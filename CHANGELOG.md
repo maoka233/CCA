@@ -1,16 +1,13 @@
-# Changelog
+# 更新日志
 
 ## 0.2.0-beta.1 — 2026-09-08
 
-First public beta of the Rust/Tauri CCA V2 desktop application.
+CCA 首个公开测试版，支持 Windows x64 和 macOS Apple Silicon。
 
-- Claude Code CLI, Codex desktop and Antigravity desktop account/API management.
-- Local in-process migration and credential handling without a Python runtime.
-- Account/API separation, switching and state inspection; light and dark themes.
-- Transparent green check/orbit icon across bundled web/native assets.
-- Explicit Cargo icon dependencies to prevent stale Windows executable icons.
-- Antigravity token refresh reads OAuth client configuration from the locally installed official client, without embedding vendor client credentials; synthetic regression fixtures and file-stamp caching.
-- MSI numeric product version `0.2.0.1` maps to the public SemVer `0.2.0-beta.1`.
-- Windows x64 installers and portable package; Apple Silicon macOS packages.
+- 在同一界面管理 Claude Code、Codex 和 Antigravity 的账号与 API 配置。
+- Codex 支持账号切换、额度查询、模型同步、思考强度配置与会话维护。
+- Claude Code 支持官方 CLI 登录、账号管理与 API 切换。
+- Antigravity 支持浏览器授权、账号热切换与额度查询。
+- 提供浅色／深色主题和系统托盘入口。
 
-Windows builds are unsigned; macOS builds are ad-hoc signed and not notarized. Automatic updates are not configured. This is a prerelease, not a claim of complete platform/client coverage or an independent security audit.
+安装包与使用提示见 [Release](https://github.com/maoka233/CCA/releases/tag/v0.2.0-beta.1)。

@@ -1,16 +1,16 @@
 {
   "version": "0.2.0-beta.1",
   "file_count": 149,
-  "source_sha256": "0dac5de5acc4e0d41ce602ac7863f66f27be1da0115e200e5e6d587bca67ccb2",
+  "source_sha256": "933d2b694e43248d10a8a5999d5d57cc107474fc4fd86c47a2e5ca5b3f7f207d",
   "files": {
     ".github/ISSUE_TEMPLATE/bug_report.md": "45e0d15030b29ef3654bf38c3af580b4ee7b34c073124c23d34a14206ba18f65",
     ".github/workflows/ci.yml": "28b3fe1ac3cf195b3cfb1f8d4b702d211ee3442e7722c8e25241b3cba7a31943",
     ".gitignore": "14bafa940f51dc2287feb2885120bcaa5ae58e086e031787e41a23e2082c9a87",
-    "CHANGELOG.md": "d5c6546ef6c2016df07f64e0c7dde365ff4c5b117429961b757d0442ce9730c7",
-    "docs/BUILD.md": "33672250248cb06922777ff03190edf6e27025d8d9392cf5181e53ac692e136d",
+    "CHANGELOG.md": "60e6c80ea02daf834ee676de58b864d1b13b733add5d0ff433548af78910273e",
+    "docs/BUILD.md": "5afcc00462b20596f421aba65a6e916913d7cceeca5574834fa9da3799d796a7",
     "LICENSE": "9229576d12ccb135b72256a5de1af41f5cc90ceb1cdb81effba4d6e9a418b040",
     "NOTICE": "6a3ac30fd02cb4f3e1551455110784d09456d8efdad6b9b016bec344226c091e",
-    "README.md": "790e05ceaa42726dc2e88aa343dc58b965071c322a054d1f8e3848565f9a5d2c",
+    "README.md": "a8660100d74fdfef5fdd38a350fcb2f3441b43cc38a5cd8c7a21db19b9469a8d",
     "rust-toolchain.toml": "826f0972b069069343ccc3b118e4c6fb13227a1224c3d1d961283afdcea4547d",
     "SECURITY.md": "75b92b2c37f46c5420a41eb7bb22599cff13f5c8cac6b29fa5e907dbd03060da",
     "THIRD_PARTY_INVENTORY.md": "3bf14810003285f2d0a254c79665178612bac5fde7319aa434fd7eb73b0fe9b0",
@@ -23,7 +23,7 @@
     "v2/public/cca-icon.png": "62e28555c158171139ea41774d2a044d819355fa2accc8c52bb1902bdef78c92",
     "v2/public/favicon.ico": "e92d3929c48e26c5bfe846819676c26ef5c6d64578c2e581e106db0e49ccf1a8",
     "v2/public/theme-init.js": "67be36cb03d690f0424fee8573f4a3ce9b1d785ad2defef5e33284074a751afe",
-    "v2/README.md": "90b992d7c15c676373ee94cd1b5845ba2b04fe5f832d2de2e9f63c94c25a63da",
+    "v2/README.md": "f8197b6b45a4de4fcabdd22f9be0b4b2c2158cf3077402c3a99d731d3941327b",
     "v2/scripts/apply-macos-icon.swift": "d50e63c33cdc57b995722af5a14fe7469c76e1f50650140498373ac0aeb2f107",
     "v2/scripts/check-ui-ipc.mjs": "1480ad56abd582e7ba6bd554c1b5e97de0296dc4ee34ad2a1d8f42ef433137da",
     "v2/scripts/generate-icons.py": "0cda859205d092ecb3df8a00a1f086cbac9fa65b96344aa6377c4af0d0190554",
@@ -153,5 +153,5 @@
     "v2/tsconfig.json": "63f8a635ab43c96a202135ba7f4c46a50338620adbfbdb0767d2ed3032cadfa3",
     "v2/vite.config.ts": "15caecd924fd2ac49c755589464a49a4780938c5ab9ef0fa6e8921232bd21b69"
   },
-  "scope": "Clean V2-only public source, no private history or runtime user data"
+  "scope": "Source files in this revision"
 }
