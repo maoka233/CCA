@@ -1,0 +1,531 @@
+{
+  "reference": "V1 ai_tool_manager.quota / ui_quota; synthetic data only",
+  "now": 1788696000.0,
+  "source_sha256": {
+    "ai_tool_manager/quota.py": "12446310613e2ce9e424dbcf9f5450fd502874d6a1eef382bff51baf387466cf",
+    "ai_tool_manager/ui_quota.py": "3dd010dfb14fc001f001f6181596356ab543bf9574e9972a60bc3ee14136adf1"
+  },
+  "tokens": [
+    {
+      "name": "unix-seconds",
+      "credential": {
+        "access_token": "fixture-access",
+        "refresh_token": "fixture-refresh",
+        "expiry": 1788699600.0
+      },
+      "expected": {
+        "action": "access"
+      }
+    },
+    {
+      "name": "unix-milliseconds",
+      "credential": {
+        "access_token": "fixture-access",
+        "refresh_token": "fixture-refresh",
+        "expiry": 1788699600000.0
+      },
+      "expected": {
+        "action": "access"
+      }
+    },
+    {
+      "name": "iso-z",
+      "credential": {
+        "access_token": "fixture-access",
+        "refresh_token": "fixture-refresh",
+        "expiry": "2026-09-06T13:00:00Z"
+      },
+      "expected": {
+        "action": "access"
+      }
+    },
+    {
+      "name": "iso-offset",
+      "credential": {
+        "access_token": "fixture-access",
+        "refresh_token": "fixture-refresh",
+        "expiry": "2026-09-06T21:00:00+08:00"
+      },
+      "expected": {
+        "action": "access"
+      }
+    },
+    {
+      "name": "iso-naive",
+      "credential": {
+        "access_token": "fixture-access",
+        "refresh_token": "fixture-refresh",
+        "expiry": "2026-09-06T13:00:00"
+      },
+      "expected": {
+        "action": "access"
+      }
+    },
+    {
+      "name": "iso-space",
+      "credential": {
+        "access_token": "fixture-access",
+        "refresh_token": "fixture-refresh",
+        "expiry": "2026-09-06 13:00:00"
+      },
+      "expected": {
+        "action": "access"
+      }
+    },
+    {
+      "name": "iso-space-offset",
+      "credential": {
+        "access_token": "fixture-access",
+        "refresh_token": "fixture-refresh",
+        "expiry": "2026-09-06 21:00:00+08:00"
+      },
+      "expected": {
+        "action": "access"
+      }
+    },
+    {
+      "name": "iso-fraction",
+      "credential": {
+        "access_token": "fixture-access",
+        "refresh_token": "fixture-refresh",
+        "expiry": "2026-09-06T12:00:00.500000Z"
+      },
+      "expected": {
+        "action": "access"
+      }
+    },
+    {
+      "name": "iso-date",
+      "credential": {
+        "access_token": "fixture-access",
+        "refresh_token": "fixture-refresh",
+        "expiry": "2026-09-07"
+      },
+      "expected": {
+        "action": "access"
+      }
+    },
+    {
+      "name": "expired",
+      "credential": {
+        "access_token": "fixture-access",
+        "refresh_token": "fixture-refresh",
+        "expiry": 1788695999.0
+      },
+      "expected": {
+        "action": "refresh",
+        "prefer_gcp": false
+      }
+    },
+    {
+      "name": "expiry-equal-now",
+      "credential": {
+        "access_token": "fixture-access",
+        "refresh_token": "fixture-refresh",
+        "expiry": 1788696000.0
+      },
+      "expected": {
+        "action": "refresh",
+        "prefer_gcp": false
+      }
+    },
+    {
+      "name": "invalid",
+      "credential": {
+        "access_token": "fixture-access",
+        "refresh_token": "fixture-refresh",
+        "expiry": "not-a-date"
+      },
+      "expected": {
+        "action": "refresh",
+        "prefer_gcp": false
+      }
+    },
+    {
+      "name": "missing",
+      "credential": {
+        "access_token": "fixture-access",
+        "refresh_token": "fixture-refresh",
+        "expiry": null
+      },
+      "expected": {
+        "action": "refresh",
+        "prefer_gcp": false
+      }
+    },
+    {
+      "name": "empty",
+      "credential": {
+        "access_token": "fixture-access",
+        "refresh_token": "fixture-refresh",
+        "expiry": ""
+      },
+      "expected": {
+        "action": "refresh",
+        "prefer_gcp": false
+      }
+    },
+    {
+      "name": "out-of-range",
+      "credential": {
+        "access_token": "fixture-access",
+        "refresh_token": "fixture-refresh",
+        "expiry": 1e+30
+      },
+      "expected": {
+        "action": "refresh",
+        "prefer_gcp": false
+      }
+    },
+    {
+      "name": "expiry-date-ms",
+      "credential": {
+        "access_token": "fixture-access",
+        "refresh_token": "fixture-refresh",
+        "expiry_date": 1788699600000.0
+      },
+      "expected": {
+        "action": "access"
+      }
+    },
+    {
+      "name": "expiry-falls-back",
+      "credential": {
+        "access_token": "fixture-access",
+        "refresh_token": "fixture-refresh",
+        "expiry": "",
+        "expiry_date": 1788699600000.0
+      },
+      "expected": {
+        "action": "access"
+      }
+    },
+    {
+      "name": "refresh-gcp-true",
+      "credential": {
+        "access_token": "fixture-access",
+        "refresh_token": "fixture-refresh",
+        "is_gcp_tos": true
+      },
+      "expected": {
+        "action": "refresh",
+        "prefer_gcp": true
+      }
+    },
+    {
+      "name": "refresh-gcp-camel",
+      "credential": {
+        "access_token": "fixture-access",
+        "refresh_token": "fixture-refresh",
+        "isGcpTos": true
+      },
+      "expected": {
+        "action": "refresh",
+        "prefer_gcp": true
+      }
+    },
+    {
+      "name": "refresh-gcp-false",
+      "credential": {
+        "access_token": "fixture-access",
+        "refresh_token": "fixture-refresh",
+        "is_gcp_tos": false
+      },
+      "expected": {
+        "action": "refresh",
+        "prefer_gcp": false
+      }
+    },
+    {
+      "name": "refresh-gcp-alias-fallback",
+      "credential": {
+        "access_token": "fixture-access",
+        "refresh_token": "fixture-refresh",
+        "is_gcp_tos": false,
+        "isGcpTos": true
+      },
+      "expected": {
+        "action": "refresh",
+        "prefer_gcp": true
+      }
+    },
+    {
+      "name": "expired-no-refresh",
+      "credential": {
+        "access_token": "fixture-access",
+        "expiry": 1788695999.0
+      },
+      "expected": {
+        "action": "access"
+      }
+    },
+    {
+      "name": "unknown-expiry-no-refresh",
+      "credential": {
+        "access_token": "fixture-access"
+      },
+      "expected": {
+        "action": "access"
+      }
+    },
+    {
+      "name": "no-access-but-refresh",
+      "credential": {
+        "refresh_token": "fixture-refresh",
+        "expiry": 1788699600.0
+      },
+      "expected": {
+        "action": "refresh",
+        "prefer_gcp": false
+      }
+    },
+    {
+      "name": "missing-auth",
+      "credential": {},
+      "expected": {
+        "action": "error"
+      }
+    },
+    {
+      "name": "empty-auth",
+      "credential": {
+        "access_token": "",
+        "refresh_token": ""
+      },
+      "expected": {
+        "action": "error"
+      }
+    }
+  ],
+  "parsing": [
+    {
+      "name": "grouped-sorted",
+      "payload": {
+        "groups": [
+          {
+            "displayName": "Gemini Models",
+            "buckets": [
+              {
+                "window": "FIVE_HOUR",
+                "remainingFraction": 0.8
+              },
+              {
+                "window": "WEEKLY",
+                "remainingFraction": 0.6
+              }
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "state": "ok",
+        "tiers": [
+          {
+            "name": "Gemini Models · Weekly Limit",
+            "remaining": 60.0
+          },
+          {
+            "name": "Gemini Models · Five Hour Limit",
+            "remaining": 80.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "disabled-and-zero",
+      "payload": {
+        "buckets": [
+          {
+            "displayName": "zero",
+            "remainingFraction": 0
+          },
+          {
+            "displayName": "hidden",
+            "remainingFraction": 1,
+            "disabled": true
+          },
+          {
+            "displayName": "unknown"
+          }
+        ]
+      },
+      "expected": {
+        "state": "warning",
+        "tiers": [
+          {
+            "name": "zero",
+            "remaining": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "remaining-percent",
+      "payload": {
+        "buckets": [
+          {
+            "displayName": "percent",
+            "remainingPercent": "72"
+          }
+        ]
+      },
+      "expected": {
+        "state": "ok",
+        "tiers": [
+          {
+            "name": "percent",
+            "remaining": 72.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "used-percent",
+      "payload": {
+        "groups": [
+          {
+            "display_name": "Claude",
+            "buckets": [
+              {
+                "display_name": "Week",
+                "usedPercent": 81
+              }
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "state": "warning",
+        "tiers": [
+          {
+            "name": "Claude · Week",
+            "remaining": 19.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "used-ratio",
+      "payload": {
+        "buckets": [
+          {
+            "bucketId": "five-hour",
+            "usedFraction": 0.3
+          }
+        ]
+      },
+      "expected": {
+        "state": "ok",
+        "tiers": [
+          {
+            "name": "five-hour",
+            "remaining": 70.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "remaining-takes-precedence",
+      "payload": {
+        "buckets": [
+          {
+            "displayName": "quota",
+            "remainingFraction": 0,
+            "usedFraction": 0
+          }
+        ]
+      },
+      "expected": {
+        "state": "warning",
+        "tiers": [
+          {
+            "name": "quota",
+            "remaining": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "model-map",
+      "payload": {
+        "models": {
+          "a": {
+            "displayName": "Model A",
+            "quotaInfo": {
+              "remainingFraction": 0.8
+            }
+          },
+          "b": {
+            "displayName": "Model A",
+            "quotaInfo": {
+              "remainingFraction": 0.2
+            }
+          }
+        }
+      },
+      "expected": {
+        "state": "warning",
+        "tiers": [
+          {
+            "name": "Model A",
+            "remaining": 20.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "availableModels",
+      "payload": {
+        "availableModels": [
+          {
+            "modelDisplayName": "Gemini Test",
+            "quota_info": {
+              "usedPct": 30
+            }
+          }
+        ]
+      },
+      "expected": {
+        "state": "ok",
+        "tiers": [
+          {
+            "name": "Gemini Test",
+            "remaining": 70.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "available_models",
+      "payload": {
+        "available_models": [
+          {
+            "model_display_name": "Claude Test",
+            "quota": {
+              "remaining_percentage": 45
+            }
+          }
+        ]
+      },
+      "expected": {
+        "state": "ok",
+        "tiers": [
+          {
+            "name": "Claude Test",
+            "remaining": 45.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "empty",
+      "payload": {
+        "models": []
+      },
+      "expected": {
+        "state": "info",
+        "tiers": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "design": "User-approved green circular check, outer orbit and circuit traces; no shield",
+  "source": "assets/branding/cca-approved-master.webp",
+  "source_sha256": "f1c1e6cdd212037a6f1bc73ea853feae4f865c405bfe41243e57979897262866",
+  "artwork_original_sha256": "34905edfe3b1dd4ba2c375765f8b54d81e27abec9ae90e6905e70f2756dc4008",
+  "normalization": "Existing approved WebP matted to RGBA: dark exterior and disc/orbit gap removed; original disc, check and orbit retained; transparent margins trimmed and mark centered in 1024px canvas at 896px maximum extent",
+  "background": "Fully transparent alpha, including the gap between the disc and orbit; no black rectangle or circular backing",
+  "outputs": {
+    "assets/branding/cca-transparent-master.png": "fa2d580c358bf3d5f9904e0c7b3b7dbd9b2e0f5c9cd121d3dfc9cd1c476bd002",
+    "src-tauri/icons/icon.png": "fa2d580c358bf3d5f9904e0c7b3b7dbd9b2e0f5c9cd121d3dfc9cd1c476bd002",
+    "src-tauri/icons/32x32.png": "a66fde942b589dd095709f79f95621d2274692e3b4f5ddaa237ae14853beaa8d",
+    "src-tauri/icons/128x128.png": "62e28555c158171139ea41774d2a044d819355fa2accc8c52bb1902bdef78c92",
+    "src-tauri/icons/128x128@2x.png": "734b36625d0ec9135d4e211ebc8037bf48d9457d950b71aab5830dfe9186d143",
+    "public/cca-icon.png": "62e28555c158171139ea41774d2a044d819355fa2accc8c52bb1902bdef78c92",
+    "src-tauri/icons/icon.ico": "e92d3929c48e26c5bfe846819676c26ef5c6d64578c2e581e106db0e49ccf1a8",
+    "public/favicon.ico": "e92d3929c48e26c5bfe846819676c26ef5c6d64578c2e581e106db0e49ccf1a8",
+    "src-tauri/icons/icon.icns": "d910749c014ae5477d55644b435cc020a3f69bdf10ebf33c7bd691b48f7459ea",
+    "src-tauri/icons/icon.rgba": "014515b1f4572ea4c4fbcc8966ff81b8511f72d1721a7edc69e63ea78ca5ebbc"
+  }
+}

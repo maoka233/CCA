@@ -1,0 +1,50 @@
+[package]
+name = "cca-v2"
+version = "0.2.0-beta.1"
+description = "CCA cross-platform desktop manager"
+license = "MIT"
+authors = ["CCA contributors"]
+edition = "2021"
+rust-version = "1.77.2"
+
+[lib]
+name = "cca_v2_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.4.1", features = [] }
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tauri = { version = "2.8.5", features = ["tray-icon"] }
+uuid = { version = "1", features = ["v4", "serde"] }
+toml_edit = "0.22"
+base64 = "0.22"
+sha2 = "0.10"
+rusqlite = { version = "0.32", features = ["bundled", "backup"] }
+axum = "0.8"
+tokio = { version = "1", features = ["rt-multi-thread", "net", "time"] }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "stream", "http2", "system-proxy"] }
+futures-util = "0.3"
+async-stream = "0.3"
+socket2 = "0.6.5"
+tauri-plugin-updater = "2"
+semver = "1"
+chrono = { version = "0.4", default-features = false, features = ["std"] }
+
+[target.'cfg(target_os = "windows")'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Security_Credentials", "Win32_Security_Cryptography", "Win32_System_Diagnostics_ToolHelp", "Win32_System_Registry", "Win32_UI_WindowsAndMessaging"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+security-framework = "3"
+
+# Keep local candidate builds bounded in size. Runtime behavior remains unchanged.
+[profile.dev]
+debug = 0
+incremental = false
+
+[profile.test]
+debug = 0
+incremental = false

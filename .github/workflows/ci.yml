@@ -1,0 +1,48 @@
+name: Build and test
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        working-directory: v2
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: v2/package-lock.json
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          toolchain: '1.98.1'
+      - name: Install locked frontend dependencies
+        run: npm ci
+      - name: Build embedded frontend
+        run: npm run build
+      - name: Frontend and IPC contracts
+        run: |
+          node scripts/status-details-unit.mjs
+          node scripts/test-native-login-flow.mjs
+          node scripts/test-native-maintenance.mjs
+          node scripts/test-antigravity-login-flow.mjs
+          node scripts/check-ui-ipc.mjs
+      - name: Rust regression tests
+        run: cargo test --manifest-path src-tauri/Cargo.toml --locked
+      - name: Native build check
+        run: cargo check --manifest-path src-tauri/Cargo.toml --locked --features tauri/custom-protocol

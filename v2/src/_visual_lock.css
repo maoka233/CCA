@@ -1,0 +1,251 @@
+
+/* ===== one-viewport visual system ===== */
+html, body, #root, .shell {
+  height: 100%;
+  max-height: 100vh;
+  overflow: hidden !important;
+}
+body { min-height: 0 !important; }
+.shell {
+  height: 100vh !important;
+  min-height: 0 !important;
+  grid-template-columns: 232px minmax(0,1fr) !important;
+  background: #08090b !important;
+  font-family: "Segoe UI", "Microsoft YaHei UI", sans-serif !important;
+  font-size: 13px !important;
+}
+.sidebar {
+  height: 100vh !important;
+  padding: 0 !important;
+  gap: 0 !important;
+  background: #0c0e12 !important;
+  border-right: 1px solid #1c2027 !important;
+}
+.brand { min-height: 64px; padding: 16px 18px 10px !important; }
+.brand strong { font-size: 16px !important; font-weight: 700 !important; color: #f4f6fa !important; }
+.brand span { font-size: 12px !important; color: #7d8592 !important; margin-top: 3px !important; }
+.brandMark { display: none !important; }
+nav { padding: 8px 10px !important; gap: 4px !important; }
+.navItem {
+  min-height: 42px !important;
+  padding: 8px 12px !important;
+  border-radius: 8px !important;
+  grid-template-columns: 1fr 8px !important;
+  color: #c3c9d3 !important;
+}
+.navCopy b { font-size: 14px !important; font-weight: 600 !important; }
+.navCopy small, .navGlyph { display: none !important; }
+.navItem.active {
+  background: #1a2030 !important;
+  color: #fff !important;
+  box-shadow: inset 3px 0 0 #5b8cff !important;
+}
+.navUtilityButton {
+  margin: auto 12px 8px !important;
+  min-height: 34px !important;
+  border-radius: 8px !important;
+  font-size: 13px !important;
+}
+.busyLabel { font-size: 12px !important; padding: 6px 14px 10px !important; }
+main {
+  height: 100vh !important;
+  min-height: 0 !important;
+  max-width: none !important;
+  padding: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  overflow: hidden !important;
+  background: #08090b !important;
+}
+.dashboardPage, main > section.dashboardPage {
+  flex: 1;
+  min-height: 0;
+  padding: 16px 18px 14px !important;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow: hidden;
+}
+.dashboardHeader { margin: 0 !important; flex: 0 0 auto; }
+.dashboardHeader h1 { font-size: 22px !important; letter-spacing: -0.02em !important; }
+.dashboardHeader p { font-size: 13px !important; color: #8b93a0 !important; }
+.dashboardHeader .ghost, .topActions .ghost, .qtActions .ghost, .qtActions .primary {
+  min-height: 32px !important;
+  height: 32px !important;
+  padding: 0 14px !important;
+  border-radius: 8px !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+.dashboardStatusBand {
+  flex: 0 0 52px;
+  margin: 0 !important;
+  padding: 0 16px !important;
+  border-radius: 10px !important;
+  background: linear-gradient(90deg, #10261b, #0d1a14) !important;
+  border: 1px solid #2a5a3c !important;
+}
+.dashboardStatusBand b { font-size: 14px !important; color: #d7f5e2 !important; }
+.dashboardStatusBand span { font-size: 12px !important; color: #8aa392 !important; }
+.dashboardStatusBand strong { font-size: 22px !important; color: #e7fff0 !important; }
+.dashboardGrid {
+  flex: 1;
+  min-height: 0;
+  margin: 0 !important;
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  grid-template-rows: 1fr 1fr !important;
+  gap: 12px !important;
+}
+.dashboardServiceCard {
+  min-height: 0 !important;
+  height: auto !important;
+  padding: 16px 16px 14px !important;
+  border-radius: 12px !important;
+  display: flex;
+  flex-direction: column;
+}
+.dashboardServiceCard.claude {
+  background: linear-gradient(180deg, #1a1633 0%, #12101f 100%) !important;
+  border-color: #3d3470 !important;
+}
+.dashboardServiceCard.codex {
+  background: linear-gradient(180deg, #102920 0%, #0c1a16 100%) !important;
+  border-color: #1f5b43 !important;
+}
+.dashboardServiceCard.antigravity {
+  background: linear-gradient(180deg, #2a1a10 0%, #1a120c 100%) !important;
+  border-color: #6a3d1f !important;
+}
+.dashboardServiceCard.health {
+  background: linear-gradient(180deg, #141a28 0%, #10141c 100%) !important;
+  border-color: #2c3b58 !important;
+}
+.dashboardServiceHead { grid-template-columns: 36px minmax(0,1fr) auto !important; align-items: center !important; }
+.dashboardServiceHead > div b { font-size: 15px !important; }
+.dashboardServiceHead small { font-size: 12px !important; color: #8b93a0 !important; }
+.dashboardMark { width: 36px !important; height: 36px !important; border-radius: 9px !important; font-size: 14px !important; }
+.dashboardServiceCard > strong {
+  font-size: 18px !important;
+  margin: 14px 0 12px !important;
+}
+.dashboardServiceCard dl { margin-top: auto !important; gap: 7px !important; }
+.dashboardServiceCard dl div { font-size: 13px !important; }
+.dashboardServiceCard dt { flex: 0 0 3.2em !important; white-space: nowrap !important; color: #8b93a0 !important; }
+.dashboardServiceCard dd { font-size: 13px !important; color: #e6eaf0 !important; }
+.dashboardServiceHead .qtBadge {
+  display: inline-flex !important;
+  align-items: center !important;
+  height: 22px !important;
+  padding: 0 8px !important;
+  white-space: nowrap !important;
+  writing-mode: horizontal-tb !important;
+  font-size: 12px !important;
+}
+.dashboardBottomCard {
+  flex: 0 0 48px;
+  margin: 0 !important;
+  padding: 0 14px !important;
+  border-radius: 10px !important;
+  background: #111318 !important;
+}
+.dashboardBottomCard span, .dashboardBottomCard code { font-size: 12px !important; }
+.qtHeader {
+  flex: 0 0 auto;
+  padding: 14px 16px 8px !important;
+  margin: 0 !important;
+}
+.qtHeader h1 { font-size: 22px !important; margin: 0 !important; }
+.qtHeader p { font-size: 13px !important; color: #8b93a0 !important; margin-top: 4px !important; }
+.qtStatusStrip {
+  flex: 0 0 36px;
+  margin: 0 16px 8px !important;
+  padding: 0 10px !important;
+  border-radius: 8px !important;
+  overflow: hidden;
+}
+.qtStatusStrip span, .qtStatusStrip small { font-size: 12px !important; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.codexRouteCard {
+  flex: 0 0 auto;
+  margin: 0 16px 8px !important;
+  padding: 10px 14px !important;
+  border-radius: 10px !important;
+}
+.codexRouteHelp { display: none !important; }
+.codexRouteForm { display: grid !important; grid-template-columns: 1fr 1fr; gap: 10px; }
+.codexRouteActions { display: flex; gap: 8px; margin-top: 8px; }
+.codexRouteActions .primary, .codexRouteActions .ghost {
+  min-height: 32px !important;
+  height: 32px !important;
+  border-radius: 8px !important;
+}
+.codexOrchestrationRow { margin-top: 8px; font-size: 12px; }
+.sessionCard, .operationCard { display: none !important; }
+.qtMiddle {
+  flex: 1 !important;
+  min-height: 0 !important;
+  margin: 0 16px 14px !important;
+  display: grid !important;
+  grid-template-columns: 148px minmax(0,1fr) !important;
+  gap: 10px !important;
+  align-items: stretch !important;
+}
+.qtActions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.qtActions button {
+  width: 100% !important;
+  min-height: 34px !important;
+  height: 34px !important;
+  border-radius: 8px !important;
+  font-size: 13px !important;
+}
+.qtGroupLabel { font-size: 12px !important; letter-spacing: 0.04em; }
+.qtRight {
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.qtProfileCard {
+  flex: 1 !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 12px !important;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.profileHeader { flex: 0 0 auto; }
+.profileHeader h3 { font-size: 16px !important; margin: 0 !important; }
+.profileHeader p, .sectionLabel { font-size: 12px !important; }
+.profileTable {
+  flex: 1 !important;
+  min-height: 0 !important;
+  margin-top: 8px !important;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.profileList {
+  flex: 1 !important;
+  overflow: auto !important;
+}
+.profileTableHead, .profileRow {
+  grid-template-columns: 58px minmax(0,1fr) minmax(110px,.4fr) 78px !important;
+}
+.profileIdentity b { font-size: 13px !important; }
+.profileIdentity small, .profileMeta small, .profileTableHead { font-size: 12px !important; letter-spacing: 0 !important; text-transform: none !important; }
+.quotaCard {
+  flex: 0 0 72px !important;
+  margin: 0 !important;
+  padding: 10px 12px !important;
+  overflow: hidden;
+}
+.quotaHeader h3 { font-size: 14px !important; }
+.quotaHeader p, .quotaPlaceholder { font-size: 12px !important; }
+.createCard { margin: 0 16px 8px !important; padding: 12px !important; flex: 0 0 auto; }
+.notice { margin: 0 16px 8px !important; }

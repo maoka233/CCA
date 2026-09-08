@@ -1,0 +1,5 @@
+CCA is an independent community project, not affiliated with or endorsed by OpenAI, Anthropic, or Google.
+
+CCA source is provided under the MIT License in LICENSE. Third-party components remain subject to their respective licenses. THIRD_PARTY_INVENTORY.md lists resolved dependencies; v2/src-tauri/resources/THIRD_PARTY_NOTICES.txt carries available upstream license and notice texts collected from the exact local dependency sources used for this build. The compiler, platform SDKs and external vendor clients are not included as application source.
+
+Names of third-party products identify compatibility only. This application does not grant account entitlements or override service terms.

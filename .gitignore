@@ -1,0 +1,17 @@
+# Build products and local state
+**/node_modules/
+**/target/
+v2/dist/
+**/*.tsbuildinfo
+.local-backups/
+reports/
+releases/
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+*.pem
+.DS_Store
+Thumbs.db

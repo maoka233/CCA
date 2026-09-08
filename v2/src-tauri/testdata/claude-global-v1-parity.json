@@ -1,0 +1,748 @@
+{
+  "source": "Actual V1 cmd_global_settings using only synthetic temporary files; user environment changes disabled",
+  "cases": [
+    {
+      "name": "no-change",
+      "input": {},
+      "settings": {
+        "env": {
+          "ANTHROPIC_BASE_URL": "https://example.invalid",
+          "ANTHROPIC_AUTH_TOKEN": "synthetic-not-a-real-key",
+          "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "100000",
+          "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "90000",
+          "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "80",
+          "CLAUDE_CODE_SUBAGENT_MODEL": "old-model",
+          "KEEP": "yes"
+        },
+        "permissions": {
+          "allow": [
+            "Read"
+          ]
+        },
+        "hooks": {
+          "fixture": true
+        }
+      },
+      "managed": "---\n# ai-tool-manager-managed: claude-agent-v1\nname: \"fixture\"\ndescription: \"Synthetic agent\"\nmodel: \"inherit\"\neffort: \"high\"\n---\nSynthetic prompt preserved by the manager.\n",
+      "unmanaged": "---\nname: user-agent\ndescription: User-owned agent\nmodel: inherit\neffort: low\n---\nDo not rewrite this user-owned file.\n",
+      "defaults": {
+        "effort": "high"
+      },
+      "expected": {
+        "path": "<SETTINGS>",
+        "max_context_tokens": "100000",
+        "autocompact_pct": "80",
+        "fixed_autocompact_window": "90000",
+        "autocompact_pct_active": false,
+        "subagent_model": "old-model",
+        "managed_agent_effort": "high",
+        "hot_apply": {
+          "subagent_model": "new subagents after settings reload",
+          "managed_agent_effort": "new invocations of managed Agents",
+          "context_and_compaction": "restart Claude Code to guarantee"
+        },
+        "managed_agents_changed": 0,
+        "unmanaged_agents_skipped": 0,
+        "warnings": []
+      },
+      "expected_settings": {
+        "env": {
+          "ANTHROPIC_BASE_URL": "https://example.invalid",
+          "ANTHROPIC_AUTH_TOKEN": "synthetic-not-a-real-key",
+          "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "100000",
+          "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "90000",
+          "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "80",
+          "CLAUDE_CODE_SUBAGENT_MODEL": "old-model",
+          "KEEP": "yes"
+        },
+        "permissions": {
+          "allow": [
+            "Read"
+          ]
+        },
+        "hooks": {
+          "fixture": true
+        }
+      },
+      "expected_effort": "high",
+      "defaults_exists": true
+    },
+    {
+      "name": "context",
+      "input": {
+        "max_context_tokens": "0200000"
+      },
+      "settings": {
+        "env": {
+          "ANTHROPIC_BASE_URL": "https://example.invalid",
+          "ANTHROPIC_AUTH_TOKEN": "synthetic-not-a-real-key",
+          "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "100000",
+          "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "90000",
+          "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "80",
+          "CLAUDE_CODE_SUBAGENT_MODEL": "old-model",
+          "KEEP": "yes"
+        },
+        "permissions": {
+          "allow": [
+            "Read"
+          ]
+        },
+        "hooks": {
+          "fixture": true
+        }
+      },
+      "managed": "---\n# ai-tool-manager-managed: claude-agent-v1\nname: \"fixture\"\ndescription: \"Synthetic agent\"\nmodel: \"inherit\"\neffort: \"high\"\n---\nSynthetic prompt preserved by the manager.\n",
+      "unmanaged": "---\nname: user-agent\ndescription: User-owned agent\nmodel: inherit\neffort: low\n---\nDo not rewrite this user-owned file.\n",
+      "defaults": {
+        "effort": "high"
+      },
+      "expected": {
+        "path": "<SETTINGS>",
+        "max_context_tokens": "200000",
+        "autocompact_pct": "80",
+        "fixed_autocompact_window": "90000",
+        "autocompact_pct_active": false,
+        "subagent_model": "old-model",
+        "managed_agent_effort": "high",
+        "hot_apply": {
+          "subagent_model": "new subagents after settings reload",
+          "managed_agent_effort": "new invocations of managed Agents",
+          "context_and_compaction": "restart Claude Code to guarantee"
+        },
+        "managed_agents_changed": 0,
+        "unmanaged_agents_skipped": 0,
+        "warnings": []
+      },
+      "expected_settings": {
+        "env": {
+          "ANTHROPIC_BASE_URL": "https://example.invalid",
+          "ANTHROPIC_AUTH_TOKEN": "synthetic-not-a-real-key",
+          "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "200000",
+          "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "90000",
+          "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "80",
+          "CLAUDE_CODE_SUBAGENT_MODEL": "old-model",
+          "KEEP": "yes"
+        },
+        "permissions": {
+          "allow": [
+            "Read"
+          ]
+        },
+        "hooks": {
+          "fixture": true
+        }
+      },
+      "expected_effort": "high",
+      "defaults_exists": true
+    },
+    {
+      "name": "fractional-percent",
+      "input": {
+        "autocompact_pct": "87.5"
+      },
+      "settings": {
+        "env": {
+          "ANTHROPIC_BASE_URL": "https://example.invalid",
+          "ANTHROPIC_AUTH_TOKEN": "synthetic-not-a-real-key",
+          "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "100000",
+          "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "90000",
+          "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "80",
+          "CLAUDE_CODE_SUBAGENT_MODEL": "old-model",
+          "KEEP": "yes"
+        },
+        "permissions": {
+          "allow": [
+            "Read"
+          ]
+        },
+        "hooks": {
+          "fixture": true
+        }
+      },
+      "managed": "---\n# ai-tool-manager-managed: claude-agent-v1\nname: \"fixture\"\ndescription: \"Synthetic agent\"\nmodel: \"inherit\"\neffort: \"high\"\n---\nSynthetic prompt preserved by the manager.\n",
+      "unmanaged": "---\nname: user-agent\ndescription: User-owned agent\nmodel: inherit\neffort: low\n---\nDo not rewrite this user-owned file.\n",
+      "defaults": {
+        "effort": "high"
+      },
+      "expected": {
+        "path": "<SETTINGS>",
+        "max_context_tokens": "100000",
+        "autocompact_pct": "87.5",
+        "fixed_autocompact_window": "",
+        "autocompact_pct_active": true,
+        "subagent_model": "old-model",
+        "managed_agent_effort": "high",
+        "hot_apply": {
+          "subagent_model": "new subagents after settings reload",
+          "managed_agent_effort": "new invocations of managed Agents",
+          "context_and_compaction": "restart Claude Code to guarantee"
+        },
+        "managed_agents_changed": 0,
+        "unmanaged_agents_skipped": 0,
+        "warnings": []
+      },
+      "expected_settings": {
+        "env": {
+          "ANTHROPIC_BASE_URL": "https://example.invalid",
+          "ANTHROPIC_AUTH_TOKEN": "synthetic-not-a-real-key",
+          "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "100000",
+          "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "87.5",
+          "CLAUDE_CODE_SUBAGENT_MODEL": "old-model",
+          "KEEP": "yes"
+        },
+        "permissions": {
+          "allow": [
+            "Read"
+          ]
+        },
+        "hooks": {
+          "fixture": true
+        }
+      },
+      "expected_effort": "high",
+      "defaults_exists": true
+    },
+    {
+      "name": "clear-percent",
+      "input": {
+        "autocompact_pct": "clear"
+      },
+      "settings": {
+        "env": {
+          "ANTHROPIC_BASE_URL": "https://example.invalid",
+          "ANTHROPIC_AUTH_TOKEN": "synthetic-not-a-real-key",
+          "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "100000",
+          "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "90000",
+          "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "80",
+          "CLAUDE_CODE_SUBAGENT_MODEL": "old-model",
+          "KEEP": "yes"
+        },
+        "permissions": {
+          "allow": [
+            "Read"
+          ]
+        },
+        "hooks": {
+          "fixture": true
+        }
+      },
+      "managed": "---\n# ai-tool-manager-managed: claude-agent-v1\nname: \"fixture\"\ndescription: \"Synthetic agent\"\nmodel: \"inherit\"\neffort: \"high\"\n---\nSynthetic prompt preserved by the manager.\n",
+      "unmanaged": "---\nname: user-agent\ndescription: User-owned agent\nmodel: inherit\neffort: low\n---\nDo not rewrite this user-owned file.\n",
+      "defaults": {
+        "effort": "high"
+      },
+      "expected": {
+        "path": "<SETTINGS>",
+        "max_context_tokens": "100000",
+        "autocompact_pct": "",
+        "fixed_autocompact_window": "",
+        "autocompact_pct_active": false,
+        "subagent_model": "old-model",
+        "managed_agent_effort": "high",
+        "hot_apply": {
+          "subagent_model": "new subagents after settings reload",
+          "managed_agent_effort": "new invocations of managed Agents",
+          "context_and_compaction": "restart Claude Code to guarantee"
+        },
+        "managed_agents_changed": 0,
+        "unmanaged_agents_skipped": 0,
+        "warnings": []
+      },
+      "expected_settings": {
+        "env": {
+          "ANTHROPIC_BASE_URL": "https://example.invalid",
+          "ANTHROPIC_AUTH_TOKEN": "synthetic-not-a-real-key",
+          "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "100000",
+          "CLAUDE_CODE_SUBAGENT_MODEL": "old-model",
+          "KEEP": "yes"
+        },
+        "permissions": {
+          "allow": [
+            "Read"
+          ]
+        },
+        "hooks": {
+          "fixture": true
+        }
+      },
+      "expected_effort": "high",
+      "defaults_exists": true
+    },
+    {
+      "name": "inherit-model",
+      "input": {
+        "global_subagent_model": "inherit"
+      },
+      "settings": {
+        "env": {
+          "ANTHROPIC_BASE_URL": "https://example.invalid",
+          "ANTHROPIC_AUTH_TOKEN": "synthetic-not-a-real-key",
+          "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "100000",
+          "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "90000",
+          "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "80",
+          "CLAUDE_CODE_SUBAGENT_MODEL": "old-model",
+          "KEEP": "yes"
+        },
+        "permissions": {
+          "allow": [
+            "Read"
+          ]
+        },
+        "hooks": {
+          "fixture": true
+        }
+      },
+      "managed": "---\n# ai-tool-manager-managed: claude-agent-v1\nname: \"fixture\"\ndescription: \"Synthetic agent\"\nmodel: \"inherit\"\neffort: \"high\"\n---\nSynthetic prompt preserved by the manager.\n",
+      "unmanaged": "---\nname: user-agent\ndescription: User-owned agent\nmodel: inherit\neffort: low\n---\nDo not rewrite this user-owned file.\n",
+      "defaults": {
+        "effort": "high"
+      },
+      "expected": {
+        "path": "<SETTINGS>",
+        "max_context_tokens": "100000",
+        "autocompact_pct": "80",
+        "fixed_autocompact_window": "90000",
+        "autocompact_pct_active": false,
+        "subagent_model": "",
+        "managed_agent_effort": "high",
+        "hot_apply": {
+          "subagent_model": "new subagents after settings reload",
+          "managed_agent_effort": "new invocations of managed Agents",
+          "context_and_compaction": "restart Claude Code to guarantee"
+        },
+        "managed_agents_changed": 0,
+        "unmanaged_agents_skipped": 0,
+        "warnings": []
+      },
+      "expected_settings": {
+        "env": {
+          "ANTHROPIC_BASE_URL": "https://example.invalid",
+          "ANTHROPIC_AUTH_TOKEN": "synthetic-not-a-real-key",
+          "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "100000",
+          "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "90000",
+          "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "80",
+          "KEEP": "yes"
+        },
+        "permissions": {
+          "allow": [
+            "Read"
+          ]
+        },
+        "hooks": {
+          "fixture": true
+        }
+      },
+      "expected_effort": "high",
+      "defaults_exists": true
+    },
+    {
+      "name": "set-model",
+      "input": {
+        "global_subagent_model": " custom-model "
+      },
+      "settings": {
+        "env": {
+          "ANTHROPIC_BASE_URL": "https://example.invalid",
+          "ANTHROPIC_AUTH_TOKEN": "synthetic-not-a-real-key",
+          "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "100000",
+          "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "90000",
+          "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "80",
+          "CLAUDE_CODE_SUBAGENT_MODEL": "old-model",
+          "KEEP": "yes"
+        },
+        "permissions": {
+          "allow": [
+            "Read"
+          ]
+        },
+        "hooks": {
+          "fixture": true
+        }
+      },
+      "managed": "---\n# ai-tool-manager-managed: claude-agent-v1\nname: \"fixture\"\ndescription: \"Synthetic agent\"\nmodel: \"inherit\"\neffort: \"high\"\n---\nSynthetic prompt preserved by the manager.\n",
+      "unmanaged": "---\nname: user-agent\ndescription: User-owned agent\nmodel: inherit\neffort: low\n---\nDo not rewrite this user-owned file.\n",
+      "defaults": {
+        "effort": "high"
+      },
+      "expected": {
+        "path": "<SETTINGS>",
+        "max_context_tokens": "100000",
+        "autocompact_pct": "80",
+        "fixed_autocompact_window": "90000",
+        "autocompact_pct_active": false,
+        "subagent_model": "custom-model",
+        "managed_agent_effort": "high",
+        "hot_apply": {
+          "subagent_model": "new subagents after settings reload",
+          "managed_agent_effort": "new invocations of managed Agents",
+          "context_and_compaction": "restart Claude Code to guarantee"
+        },
+        "managed_agents_changed": 0,
+        "unmanaged_agents_skipped": 0,
+        "warnings": []
+      },
+      "expected_settings": {
+        "env": {
+          "ANTHROPIC_BASE_URL": "https://example.invalid",
+          "ANTHROPIC_AUTH_TOKEN": "synthetic-not-a-real-key",
+          "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "100000",
+          "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "90000",
+          "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "80",
+          "CLAUDE_CODE_SUBAGENT_MODEL": "custom-model",
+          "KEEP": "yes"
+        },
+        "permissions": {
+          "allow": [
+            "Read"
+          ]
+        },
+        "hooks": {
+          "fixture": true
+        }
+      },
+      "expected_effort": "high",
+      "defaults_exists": true
+    },
+    {
+      "name": "effort",
+      "input": {
+        "managed_agent_effort": "max"
+      },
+      "settings": {
+        "env": {
+          "ANTHROPIC_BASE_URL": "https://example.invalid",
+          "ANTHROPIC_AUTH_TOKEN": "synthetic-not-a-real-key",
+          "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "100000",
+          "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "90000",
+          "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "80",
+          "CLAUDE_CODE_SUBAGENT_MODEL": "old-model",
+          "KEEP": "yes"
+        },
+        "permissions": {
+          "allow": [
+            "Read"
+          ]
+        },
+        "hooks": {
+          "fixture": true
+        }
+      },
+      "managed": "---\n# ai-tool-manager-managed: claude-agent-v1\nname: \"fixture\"\ndescription: \"Synthetic agent\"\nmodel: \"inherit\"\neffort: \"high\"\n---\nSynthetic prompt preserved by the manager.\n",
+      "unmanaged": "---\nname: user-agent\ndescription: User-owned agent\nmodel: inherit\neffort: low\n---\nDo not rewrite this user-owned file.\n",
+      "defaults": {
+        "effort": "high"
+      },
+      "expected": {
+        "path": "<SETTINGS>",
+        "max_context_tokens": "100000",
+        "autocompact_pct": "80",
+        "fixed_autocompact_window": "90000",
+        "autocompact_pct_active": false,
+        "subagent_model": "old-model",
+        "managed_agent_effort": "max",
+        "hot_apply": {
+          "subagent_model": "new subagents after settings reload",
+          "managed_agent_effort": "new invocations of managed Agents",
+          "context_and_compaction": "restart Claude Code to guarantee"
+        },
+        "managed_agents_changed": 1,
+        "unmanaged_agents_skipped": 1,
+        "warnings": []
+      },
+      "expected_settings": {
+        "env": {
+          "ANTHROPIC_BASE_URL": "https://example.invalid",
+          "ANTHROPIC_AUTH_TOKEN": "synthetic-not-a-real-key",
+          "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "100000",
+          "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "90000",
+          "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "80",
+          "CLAUDE_CODE_SUBAGENT_MODEL": "old-model",
+          "KEEP": "yes"
+        },
+        "permissions": {
+          "allow": [
+            "Read"
+          ]
+        },
+        "hooks": {
+          "fixture": true
+        }
+      },
+      "expected_effort": "max",
+      "defaults_exists": true
+    },
+    {
+      "name": "unchanged-effort",
+      "input": {
+        "managed_agent_effort": "high"
+      },
+      "settings": {
+        "env": {
+          "ANTHROPIC_BASE_URL": "https://example.invalid",
+          "ANTHROPIC_AUTH_TOKEN": "synthetic-not-a-real-key",
+          "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "100000",
+          "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "90000",
+          "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "80",
+          "CLAUDE_CODE_SUBAGENT_MODEL": "old-model",
+          "KEEP": "yes"
+        },
+        "permissions": {
+          "allow": [
+            "Read"
+          ]
+        },
+        "hooks": {
+          "fixture": true
+        }
+      },
+      "managed": "---\n# ai-tool-manager-managed: claude-agent-v1\nname: \"fixture\"\ndescription: \"Synthetic agent\"\nmodel: \"inherit\"\neffort: \"high\"\n---\nSynthetic prompt preserved by the manager.\n",
+      "unmanaged": "---\nname: user-agent\ndescription: User-owned agent\nmodel: inherit\neffort: low\n---\nDo not rewrite this user-owned file.\n",
+      "defaults": {
+        "effort": "high"
+      },
+      "expected": {
+        "path": "<SETTINGS>",
+        "max_context_tokens": "100000",
+        "autocompact_pct": "80",
+        "fixed_autocompact_window": "90000",
+        "autocompact_pct_active": false,
+        "subagent_model": "old-model",
+        "managed_agent_effort": "high",
+        "hot_apply": {
+          "subagent_model": "new subagents after settings reload",
+          "managed_agent_effort": "new invocations of managed Agents",
+          "context_and_compaction": "restart Claude Code to guarantee"
+        },
+        "managed_agents_changed": 0,
+        "unmanaged_agents_skipped": 1,
+        "warnings": []
+      },
+      "expected_settings": {
+        "env": {
+          "ANTHROPIC_BASE_URL": "https://example.invalid",
+          "ANTHROPIC_AUTH_TOKEN": "synthetic-not-a-real-key",
+          "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "100000",
+          "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "90000",
+          "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "80",
+          "CLAUDE_CODE_SUBAGENT_MODEL": "old-model",
+          "KEEP": "yes"
+        },
+        "permissions": {
+          "allow": [
+            "Read"
+          ]
+        },
+        "hooks": {
+          "fixture": true
+        }
+      },
+      "expected_effort": "high",
+      "defaults_exists": true
+    },
+    {
+      "name": "clear-effort",
+      "input": {
+        "managed_agent_effort": "clear"
+      },
+      "settings": {
+        "env": {
+          "ANTHROPIC_BASE_URL": "https://example.invalid",
+          "ANTHROPIC_AUTH_TOKEN": "synthetic-not-a-real-key",
+          "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "100000",
+          "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "90000",
+          "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "80",
+          "CLAUDE_CODE_SUBAGENT_MODEL": "old-model",
+          "KEEP": "yes"
+        },
+        "permissions": {
+          "allow": [
+            "Read"
+          ]
+        },
+        "hooks": {
+          "fixture": true
+        }
+      },
+      "managed": "---\n# ai-tool-manager-managed: claude-agent-v1\nname: \"fixture\"\ndescription: \"Synthetic agent\"\nmodel: \"inherit\"\neffort: \"high\"\n---\nSynthetic prompt preserved by the manager.\n",
+      "unmanaged": "---\nname: user-agent\ndescription: User-owned agent\nmodel: inherit\neffort: low\n---\nDo not rewrite this user-owned file.\n",
+      "defaults": {
+        "effort": "high"
+      },
+      "expected": {
+        "path": "<SETTINGS>",
+        "max_context_tokens": "100000",
+        "autocompact_pct": "80",
+        "fixed_autocompact_window": "90000",
+        "autocompact_pct_active": false,
+        "subagent_model": "old-model",
+        "managed_agent_effort": "",
+        "hot_apply": {
+          "subagent_model": "new subagents after settings reload",
+          "managed_agent_effort": "new invocations of managed Agents",
+          "context_and_compaction": "restart Claude Code to guarantee"
+        },
+        "managed_agents_changed": 1,
+        "unmanaged_agents_skipped": 1,
+        "warnings": []
+      },
+      "expected_settings": {
+        "env": {
+          "ANTHROPIC_BASE_URL": "https://example.invalid",
+          "ANTHROPIC_AUTH_TOKEN": "synthetic-not-a-real-key",
+          "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "100000",
+          "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "90000",
+          "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "80",
+          "CLAUDE_CODE_SUBAGENT_MODEL": "old-model",
+          "KEEP": "yes"
+        },
+        "permissions": {
+          "allow": [
+            "Read"
+          ]
+        },
+        "hooks": {
+          "fixture": true
+        }
+      },
+      "expected_effort": "",
+      "defaults_exists": false
+    },
+    {
+      "name": "all",
+      "input": {
+        "max_context_tokens": "300000",
+        "autocompact_pct": "75",
+        "global_subagent_model": "new-model",
+        "managed_agent_effort": "xhigh"
+      },
+      "settings": {
+        "env": {
+          "ANTHROPIC_BASE_URL": "https://example.invalid",
+          "ANTHROPIC_AUTH_TOKEN": "synthetic-not-a-real-key",
+          "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "100000",
+          "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "90000",
+          "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "80",
+          "CLAUDE_CODE_SUBAGENT_MODEL": "old-model",
+          "KEEP": "yes"
+        },
+        "permissions": {
+          "allow": [
+            "Read"
+          ]
+        },
+        "hooks": {
+          "fixture": true
+        }
+      },
+      "managed": "---\n# ai-tool-manager-managed: claude-agent-v1\nname: \"fixture\"\ndescription: \"Synthetic agent\"\nmodel: \"inherit\"\neffort: \"high\"\n---\nSynthetic prompt preserved by the manager.\n",
+      "unmanaged": "---\nname: user-agent\ndescription: User-owned agent\nmodel: inherit\neffort: low\n---\nDo not rewrite this user-owned file.\n",
+      "defaults": {
+        "effort": "high"
+      },
+      "expected": {
+        "path": "<SETTINGS>",
+        "max_context_tokens": "300000",
+        "autocompact_pct": "75",
+        "fixed_autocompact_window": "",
+        "autocompact_pct_active": true,
+        "subagent_model": "new-model",
+        "managed_agent_effort": "xhigh",
+        "hot_apply": {
+          "subagent_model": "new subagents after settings reload",
+          "managed_agent_effort": "new invocations of managed Agents",
+          "context_and_compaction": "restart Claude Code to guarantee"
+        },
+        "managed_agents_changed": 1,
+        "unmanaged_agents_skipped": 1,
+        "warnings": []
+      },
+      "expected_settings": {
+        "env": {
+          "ANTHROPIC_BASE_URL": "https://example.invalid",
+          "ANTHROPIC_AUTH_TOKEN": "synthetic-not-a-real-key",
+          "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "300000",
+          "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "75",
+          "CLAUDE_CODE_SUBAGENT_MODEL": "new-model",
+          "KEEP": "yes"
+        },
+        "permissions": {
+          "allow": [
+            "Read"
+          ]
+        },
+        "hooks": {
+          "fixture": true
+        }
+      },
+      "expected_effort": "xhigh",
+      "defaults_exists": true
+    },
+    {
+      "name": "clear-context",
+      "input": {
+        "max_context_tokens": "clear"
+      },
+      "settings": {
+        "env": {
+          "ANTHROPIC_BASE_URL": "https://example.invalid",
+          "ANTHROPIC_AUTH_TOKEN": "synthetic-not-a-real-key",
+          "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "100000",
+          "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "90000",
+          "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "80",
+          "CLAUDE_CODE_SUBAGENT_MODEL": "old-model",
+          "KEEP": "yes"
+        },
+        "permissions": {
+          "allow": [
+            "Read"
+          ]
+        },
+        "hooks": {
+          "fixture": true
+        }
+      },
+      "managed": "---\n# ai-tool-manager-managed: claude-agent-v1\nname: \"fixture\"\ndescription: \"Synthetic agent\"\nmodel: \"inherit\"\neffort: \"high\"\n---\nSynthetic prompt preserved by the manager.\n",
+      "unmanaged": "---\nname: user-agent\ndescription: User-owned agent\nmodel: inherit\neffort: low\n---\nDo not rewrite this user-owned file.\n",
+      "defaults": {
+        "effort": "high"
+      },
+      "expected": {
+        "path": "<SETTINGS>",
+        "max_context_tokens": "",
+        "autocompact_pct": "80",
+        "fixed_autocompact_window": "90000",
+        "autocompact_pct_active": false,
+        "subagent_model": "old-model",
+        "managed_agent_effort": "high",
+        "hot_apply": {
+          "subagent_model": "new subagents after settings reload",
+          "managed_agent_effort": "new invocations of managed Agents",
+          "context_and_compaction": "restart Claude Code to guarantee"
+        },
+        "managed_agents_changed": 0,
+        "unmanaged_agents_skipped": 0,
+        "warnings": []
+      },
+      "expected_settings": {
+        "env": {
+          "ANTHROPIC_BASE_URL": "https://example.invalid",
+          "ANTHROPIC_AUTH_TOKEN": "synthetic-not-a-real-key",
+          "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "90000",
+          "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "80",
+          "CLAUDE_CODE_SUBAGENT_MODEL": "old-model",
+          "KEEP": "yes"
+        },
+        "permissions": {
+          "allow": [
+            "Read"
+          ]
+        },
+        "hooks": {
+          "fixture": true
+        }
+      },
+      "expected_effort": "high",
+      "defaults_exists": true
+    }
+  ]
+}

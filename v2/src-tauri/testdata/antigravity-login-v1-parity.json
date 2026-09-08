@@ -1,0 +1,457 @@
+{
+  "source": "Actual V1 pure serialization; synthetic fixtures only",
+  "cases": [
+    {
+      "token": {
+        "access_token": "synthetic-access",
+        "refresh_token": "synthetic-refresh",
+        "token_type": "Bearer",
+        "expiry": "2030-01-01T00:00:00Z",
+        "is_gcp_tos": false,
+        "isGcpTos": false
+      },
+      "user": {
+        "id": "synthetic-user",
+        "email": "fixture@example.invalid",
+        "name": "Fixture User",
+        "picture": "https://example.invalid/avatar"
+      },
+      "assist": {
+        "paidTier": {
+          "id": "fixture-tier",
+          "name": "Tier",
+          "description": "Fixture only",
+          "usesGcpTos": false,
+          "isDefault": true,
+          "userDefinedCloudaicompanionProject": false,
+          "upgradeSubscriptionUri": "https://example.invalid/upgrade",
+          "upgradeSubscriptionText": "Upgrade",
+          "upgradeButtonText": "Choose",
+          "clientExperienceTag": "fixture"
+        },
+        "currentTier": {
+          "id": "ignored-current"
+        }
+      },
+      "cascade": null,
+      "oauth_topic": "CvkBCh9hdXRoU3RhdGVXaXRoQ29udGV4dFNlbnRpbmVsS2V5EtUBCtIBeyJzdGF0ZSI6InNpZ25lZEluIiwiY29udGV4dCI6eyJwcm9qZWN0IjoiIiwic2hvd1Byb2plY3RFcnJvciI6ZmFsc2UsImVycm9yTWVzc2FnZSI6IiIsImluZWxpZ2libGVNZXNzYWdlIjoiIiwidmVyaWZpY2F0aW9uVXJsIjoiIiwiaXNHY3BUb3MiOmZhbHNlLCJicm93c2VyT3BlbkZhaWxlZCI6ZmFsc2UsImFwcGVhbFVybCI6IiIsImFwcGVhbExpbmtUZXh0IjoiIn19CmcKGW9hdXRoVG9rZW5JbmZvU2VudGluZWxLZXkSSgpIQ2hCemVXNTBhR1YwYVdNdFlXTmpaWE56RWdaQ1pXRnlaWElhRVhONWJuUm9aWFJwWXkxeVpXWnlaWE5vSWdZSWdMSHZoZ2M9",
+      "user_topic": "Co0CChV1c2VyU3RhdHVzU2VudGluZWxLZXkS8wEK8AFHZ3hHYVhoMGRYSmxJRlZ6WlhJNkYyWnBlSFIxY21WQVpYaGhiWEJzWlM1cGJuWmhiR2xrb2dKb0NneG1hWGgwZFhKbExYUnBaWElTQkZScFpYSWFERVpwZUhSMWNtVWdiMjVzZVRBQk9oOW9kSFJ3Y3pvdkwyVjRZVzF3YkdVdWFXNTJZV3hwWkM5MWNHZHlZV1JsUWdkVmNHZHlZV1JsV2daRGFHOXZjMlZpQjJacGVIUjFjbVZ5QndnQkVPZ0hHREt5QWg1b2RIUndjem92TDJWNFlXMXdiR1V1YVc1MllXeHBaQzloZG1GMFlYST0=",
+      "credits_topic": "CiUKG2F2YWlsYWJsZUNyZWRpdHNTZW50aW5lbEtleRIGCgRFT2dICigKHm1pbmltdW1DcmVkaXRBbW91bnRGb3JVc2FnZUtleRIGCgRFREk9"
+    },
+    {
+      "token": {
+        "access_token": "synthetic-access",
+        "refresh_token": "synthetic-refresh",
+        "token_type": "Bearer",
+        "expiry": "2030-01-01T00:00:00Z",
+        "is_gcp_tos": false,
+        "isGcpTos": false
+      },
+      "user": {
+        "id": "synthetic-user",
+        "email": "fixture@example.invalid",
+        "name": "Fixture User",
+        "picture": "https://example.invalid/avatar"
+      },
+      "assist": {
+        "paidTier": {
+          "id": "fixture-tier",
+          "name": "Tier",
+          "description": "Fixture only",
+          "usesGcpTos": false,
+          "isDefault": true,
+          "userDefinedCloudaicompanionProject": false,
+          "upgradeSubscriptionUri": "https://example.invalid/upgrade",
+          "upgradeSubscriptionText": "Upgrade",
+          "upgradeButtonText": "Choose",
+          "clientExperienceTag": "fixture"
+        },
+        "currentTier": {
+          "id": "ignored-current"
+        }
+      },
+      "cascade": "ChdzeW50aGV0aWMtbW9kZWwtY2F0YWxvZw==",
+      "oauth_topic": "CvkBCh9hdXRoU3RhdGVXaXRoQ29udGV4dFNlbnRpbmVsS2V5EtUBCtIBeyJzdGF0ZSI6InNpZ25lZEluIiwiY29udGV4dCI6eyJwcm9qZWN0IjoiIiwic2hvd1Byb2plY3RFcnJvciI6ZmFsc2UsImVycm9yTWVzc2FnZSI6IiIsImluZWxpZ2libGVNZXNzYWdlIjoiIiwidmVyaWZpY2F0aW9uVXJsIjoiIiwiaXNHY3BUb3MiOmZhbHNlLCJicm93c2VyT3BlbkZhaWxlZCI6ZmFsc2UsImFwcGVhbFVybCI6IiIsImFwcGVhbExpbmtUZXh0IjoiIn19CmcKGW9hdXRoVG9rZW5JbmZvU2VudGluZWxLZXkSSgpIQ2hCemVXNTBhR1YwYVdNdFlXTmpaWE56RWdaQ1pXRnlaWElhRVhONWJuUm9aWFJwWXkxeVpXWnlaWE5vSWdZSWdMSHZoZ2M9",
+      "user_topic": "CrECChV1c2VyU3RhdHVzU2VudGluZWxLZXkSlwIKlAJHZ3hHYVhoMGRYSmxJRlZ6WlhJNkYyWnBlSFIxY21WQVpYaGhiWEJzWlM1cGJuWmhiR2xraWdJWkNoZHplVzUwYUdWMGFXTXRiVzlrWld3dFkyRjBZV3h2WjZJQ2FBb01abWw0ZEhWeVpTMTBhV1Z5RWdSVWFXVnlHZ3hHYVhoMGRYSmxJRzl1Ykhrd0FUb2ZhSFIwY0hNNkx5OWxlR0Z0Y0d4bExtbHVkbUZzYVdRdmRYQm5jbUZrWlVJSFZYQm5jbUZrWlZvR1EyaHZiM05sWWdkbWFYaDBkWEpsY2djSUFSRG9CeGd5c2dJZWFIUjBjSE02THk5bGVHRnRjR3hsTG1sdWRtRnNhV1F2WVhaaGRHRnk=",
+      "credits_topic": "CiUKG2F2YWlsYWJsZUNyZWRpdHNTZW50aW5lbEtleRIGCgRFT2dICigKHm1pbmltdW1DcmVkaXRBbW91bnRGb3JVc2FnZUtleRIGCgRFREk9"
+    },
+    {
+      "token": {
+        "access_token": "synthetic-access",
+        "refresh_token": "synthetic-refresh",
+        "token_type": "Bearer",
+        "expiry": "2030-01-01T00:00:00Z",
+        "is_gcp_tos": false,
+        "isGcpTos": false
+      },
+      "user": {
+        "id": "synthetic-user",
+        "email": "fixture@example.invalid",
+        "name": "Fixture User",
+        "picture": "https://example.invalid/avatar"
+      },
+      "assist": {
+        "paidTier": {
+          "id": "fixture-tier",
+          "name": "Tier",
+          "description": "Fixture only",
+          "usesGcpTos": false,
+          "isDefault": true,
+          "userDefinedCloudaicompanionProject": false,
+          "upgradeSubscriptionUri": "https://example.invalid/upgrade",
+          "upgradeSubscriptionText": "Upgrade",
+          "upgradeButtonText": "Choose",
+          "clientExperienceTag": "fixture",
+          "upgradeSubscriptionType": "GDP"
+        },
+        "currentTier": {
+          "id": "ignored-current"
+        }
+      },
+      "cascade": null,
+      "oauth_topic": "CvkBCh9hdXRoU3RhdGVXaXRoQ29udGV4dFNlbnRpbmVsS2V5EtUBCtIBeyJzdGF0ZSI6InNpZ25lZEluIiwiY29udGV4dCI6eyJwcm9qZWN0IjoiIiwic2hvd1Byb2plY3RFcnJvciI6ZmFsc2UsImVycm9yTWVzc2FnZSI6IiIsImluZWxpZ2libGVNZXNzYWdlIjoiIiwidmVyaWZpY2F0aW9uVXJsIjoiIiwiaXNHY3BUb3MiOmZhbHNlLCJicm93c2VyT3BlbkZhaWxlZCI6ZmFsc2UsImFwcGVhbFVybCI6IiIsImFwcGVhbExpbmtUZXh0IjoiIn19CmcKGW9hdXRoVG9rZW5JbmZvU2VudGluZWxLZXkSSgpIQ2hCemVXNTBhR1YwYVdNdFlXTmpaWE56RWdaQ1pXRnlaWElhRVhONWJuUm9aWFJwWXkxeVpXWnlaWE5vSWdZSWdMSHZoZ2M9",
+      "user_topic": "CpECChV1c2VyU3RhdHVzU2VudGluZWxLZXkS9wEK9AFHZ3hHYVhoMGRYSmxJRlZ6WlhJNkYyWnBlSFIxY21WQVpYaGhiWEJzWlM1cGJuWmhiR2xrb2dKcUNneG1hWGgwZFhKbExYUnBaWElTQkZScFpYSWFERVpwZUhSMWNtVWdiMjVzZVRBQk9oOW9kSFJ3Y3pvdkwyVjRZVzF3YkdVdWFXNTJZV3hwWkM5MWNHZHlZV1JsUWdkVmNHZHlZV1JsV2daRGFHOXZjMlZpQjJacGVIUjFjbVZ5QndnQkVPZ0hHREpJQWJJQ0htaDBkSEJ6T2k4dlpYaGhiWEJzWlM1cGJuWmhiR2xrTDJGMllYUmhjZz09",
+      "credits_topic": "CiUKG2F2YWlsYWJsZUNyZWRpdHNTZW50aW5lbEtleRIGCgRFT2dICigKHm1pbmltdW1DcmVkaXRBbW91bnRGb3JVc2FnZUtleRIGCgRFREk9"
+    },
+    {
+      "token": {
+        "access_token": "synthetic-access",
+        "refresh_token": "synthetic-refresh",
+        "token_type": "Bearer",
+        "expiry": "2030-01-01T00:00:00Z",
+        "is_gcp_tos": false,
+        "isGcpTos": false
+      },
+      "user": {
+        "id": "synthetic-user",
+        "email": "fixture@example.invalid",
+        "name": "Fixture User",
+        "picture": "https://example.invalid/avatar"
+      },
+      "assist": {
+        "paidTier": {
+          "id": "fixture-tier",
+          "name": "Tier",
+          "description": "Fixture only",
+          "usesGcpTos": false,
+          "isDefault": true,
+          "userDefinedCloudaicompanionProject": false,
+          "upgradeSubscriptionUri": "https://example.invalid/upgrade",
+          "upgradeSubscriptionText": "Upgrade",
+          "upgradeButtonText": "Choose",
+          "clientExperienceTag": "fixture",
+          "upgradeSubscriptionType": "GDP"
+        },
+        "currentTier": {
+          "id": "ignored-current"
+        }
+      },
+      "cascade": "ChdzeW50aGV0aWMtbW9kZWwtY2F0YWxvZw==",
+      "oauth_topic": "CvkBCh9hdXRoU3RhdGVXaXRoQ29udGV4dFNlbnRpbmVsS2V5EtUBCtIBeyJzdGF0ZSI6InNpZ25lZEluIiwiY29udGV4dCI6eyJwcm9qZWN0IjoiIiwic2hvd1Byb2plY3RFcnJvciI6ZmFsc2UsImVycm9yTWVzc2FnZSI6IiIsImluZWxpZ2libGVNZXNzYWdlIjoiIiwidmVyaWZpY2F0aW9uVXJsIjoiIiwiaXNHY3BUb3MiOmZhbHNlLCJicm93c2VyT3BlbkZhaWxlZCI6ZmFsc2UsImFwcGVhbFVybCI6IiIsImFwcGVhbExpbmtUZXh0IjoiIn19CmcKGW9hdXRoVG9rZW5JbmZvU2VudGluZWxLZXkSSgpIQ2hCemVXNTBhR1YwYVdNdFlXTmpaWE56RWdaQ1pXRnlaWElhRVhONWJuUm9aWFJwWXkxeVpXWnlaWE5vSWdZSWdMSHZoZ2M9",
+      "user_topic": "CrUCChV1c2VyU3RhdHVzU2VudGluZWxLZXkSmwIKmAJHZ3hHYVhoMGRYSmxJRlZ6WlhJNkYyWnBlSFIxY21WQVpYaGhiWEJzWlM1cGJuWmhiR2xraWdJWkNoZHplVzUwYUdWMGFXTXRiVzlrWld3dFkyRjBZV3h2WjZJQ2Fnb01abWw0ZEhWeVpTMTBhV1Z5RWdSVWFXVnlHZ3hHYVhoMGRYSmxJRzl1Ykhrd0FUb2ZhSFIwY0hNNkx5OWxlR0Z0Y0d4bExtbHVkbUZzYVdRdmRYQm5jbUZrWlVJSFZYQm5jbUZrWlZvR1EyaHZiM05sWWdkbWFYaDBkWEpsY2djSUFSRG9CeGd5U0FHeUFoNW9kSFJ3Y3pvdkwyVjRZVzF3YkdVdWFXNTJZV3hwWkM5aGRtRjBZWEk9",
+      "credits_topic": "CiUKG2F2YWlsYWJsZUNyZWRpdHNTZW50aW5lbEtleRIGCgRFT2dICigKHm1pbmltdW1DcmVkaXRBbW91bnRGb3JVc2FnZUtleRIGCgRFREk9"
+    },
+    {
+      "token": {
+        "access_token": "synthetic-access",
+        "refresh_token": "synthetic-refresh",
+        "token_type": "Bearer",
+        "expiry": "2030-01-01T00:00:00Z",
+        "is_gcp_tos": false,
+        "isGcpTos": false
+      },
+      "user": {
+        "id": "synthetic-user",
+        "email": "fixture@example.invalid",
+        "name": "Fixture User",
+        "picture": "https://example.invalid/avatar"
+      },
+      "assist": {
+        "paidTier": {
+          "id": "fixture-tier",
+          "name": "Tier",
+          "description": "Fixture only",
+          "usesGcpTos": false,
+          "isDefault": true,
+          "userDefinedCloudaicompanionProject": false,
+          "upgradeSubscriptionUri": "https://example.invalid/upgrade",
+          "upgradeSubscriptionText": "Upgrade",
+          "upgradeButtonText": "Choose",
+          "clientExperienceTag": "fixture",
+          "upgradeSubscriptionType": "GOOGLE_ONE_HELIUM"
+        },
+        "currentTier": {
+          "id": "ignored-current"
+        }
+      },
+      "cascade": null,
+      "oauth_topic": "CvkBCh9hdXRoU3RhdGVXaXRoQ29udGV4dFNlbnRpbmVsS2V5EtUBCtIBeyJzdGF0ZSI6InNpZ25lZEluIiwiY29udGV4dCI6eyJwcm9qZWN0IjoiIiwic2hvd1Byb2plY3RFcnJvciI6ZmFsc2UsImVycm9yTWVzc2FnZSI6IiIsImluZWxpZ2libGVNZXNzYWdlIjoiIiwidmVyaWZpY2F0aW9uVXJsIjoiIiwiaXNHY3BUb3MiOmZhbHNlLCJicm93c2VyT3BlbkZhaWxlZCI6ZmFsc2UsImFwcGVhbFVybCI6IiIsImFwcGVhbExpbmtUZXh0IjoiIn19CmcKGW9hdXRoVG9rZW5JbmZvU2VudGluZWxLZXkSSgpIQ2hCemVXNTBhR1YwYVdNdFlXTmpaWE56RWdaQ1pXRnlaWElhRVhONWJuUm9aWFJwWXkxeVpXWnlaWE5vSWdZSWdMSHZoZ2M9",
+      "user_topic": "CpECChV1c2VyU3RhdHVzU2VudGluZWxLZXkS9wEK9AFHZ3hHYVhoMGRYSmxJRlZ6WlhJNkYyWnBlSFIxY21WQVpYaGhiWEJzWlM1cGJuWmhiR2xrb2dKcUNneG1hWGgwZFhKbExYUnBaWElTQkZScFpYSWFERVpwZUhSMWNtVWdiMjVzZVRBQk9oOW9kSFJ3Y3pvdkwyVjRZVzF3YkdVdWFXNTJZV3hwWkM5MWNHZHlZV1JsUWdkVmNHZHlZV1JsV2daRGFHOXZjMlZpQjJacGVIUjFjbVZ5QndnQkVPZ0hHREpJQkxJQ0htaDBkSEJ6T2k4dlpYaGhiWEJzWlM1cGJuWmhiR2xrTDJGMllYUmhjZz09",
+      "credits_topic": "CiUKG2F2YWlsYWJsZUNyZWRpdHNTZW50aW5lbEtleRIGCgRFT2dICigKHm1pbmltdW1DcmVkaXRBbW91bnRGb3JVc2FnZUtleRIGCgRFREk9"
+    },
+    {
+      "token": {
+        "access_token": "synthetic-access",
+        "refresh_token": "synthetic-refresh",
+        "token_type": "Bearer",
+        "expiry": "2030-01-01T00:00:00Z",
+        "is_gcp_tos": false,
+        "isGcpTos": false
+      },
+      "user": {
+        "id": "synthetic-user",
+        "email": "fixture@example.invalid",
+        "name": "Fixture User",
+        "picture": "https://example.invalid/avatar"
+      },
+      "assist": {
+        "paidTier": {
+          "id": "fixture-tier",
+          "name": "Tier",
+          "description": "Fixture only",
+          "usesGcpTos": false,
+          "isDefault": true,
+          "userDefinedCloudaicompanionProject": false,
+          "upgradeSubscriptionUri": "https://example.invalid/upgrade",
+          "upgradeSubscriptionText": "Upgrade",
+          "upgradeButtonText": "Choose",
+          "clientExperienceTag": "fixture",
+          "upgradeSubscriptionType": "GOOGLE_ONE_HELIUM"
+        },
+        "currentTier": {
+          "id": "ignored-current"
+        }
+      },
+      "cascade": "ChdzeW50aGV0aWMtbW9kZWwtY2F0YWxvZw==",
+      "oauth_topic": "CvkBCh9hdXRoU3RhdGVXaXRoQ29udGV4dFNlbnRpbmVsS2V5EtUBCtIBeyJzdGF0ZSI6InNpZ25lZEluIiwiY29udGV4dCI6eyJwcm9qZWN0IjoiIiwic2hvd1Byb2plY3RFcnJvciI6ZmFsc2UsImVycm9yTWVzc2FnZSI6IiIsImluZWxpZ2libGVNZXNzYWdlIjoiIiwidmVyaWZpY2F0aW9uVXJsIjoiIiwiaXNHY3BUb3MiOmZhbHNlLCJicm93c2VyT3BlbkZhaWxlZCI6ZmFsc2UsImFwcGVhbFVybCI6IiIsImFwcGVhbExpbmtUZXh0IjoiIn19CmcKGW9hdXRoVG9rZW5JbmZvU2VudGluZWxLZXkSSgpIQ2hCemVXNTBhR1YwYVdNdFlXTmpaWE56RWdaQ1pXRnlaWElhRVhONWJuUm9aWFJwWXkxeVpXWnlaWE5vSWdZSWdMSHZoZ2M9",
+      "user_topic": "CrUCChV1c2VyU3RhdHVzU2VudGluZWxLZXkSmwIKmAJHZ3hHYVhoMGRYSmxJRlZ6WlhJNkYyWnBlSFIxY21WQVpYaGhiWEJzWlM1cGJuWmhiR2xraWdJWkNoZHplVzUwYUdWMGFXTXRiVzlrWld3dFkyRjBZV3h2WjZJQ2Fnb01abWw0ZEhWeVpTMTBhV1Z5RWdSVWFXVnlHZ3hHYVhoMGRYSmxJRzl1Ykhrd0FUb2ZhSFIwY0hNNkx5OWxlR0Z0Y0d4bExtbHVkbUZzYVdRdmRYQm5jbUZrWlVJSFZYQm5jbUZrWlZvR1EyaHZiM05sWWdkbWFYaDBkWEpsY2djSUFSRG9CeGd5U0FTeUFoNW9kSFJ3Y3pvdkwyVjRZVzF3YkdVdWFXNTJZV3hwWkM5aGRtRjBZWEk9",
+      "credits_topic": "CiUKG2F2YWlsYWJsZUNyZWRpdHNTZW50aW5lbEtleRIGCgRFT2dICigKHm1pbmltdW1DcmVkaXRBbW91bnRGb3JVc2FnZUtleRIGCgRFREk9"
+    },
+    {
+      "token": {
+        "access_token": "synthetic-access",
+        "refresh_token": "synthetic-refresh",
+        "token_type": "Bearer",
+        "expiry": "2030-01-01T00:00:00Z",
+        "is_gcp_tos": true,
+        "isGcpTos": true
+      },
+      "user": {
+        "id": "synthetic-user",
+        "email": "fixture@example.invalid",
+        "name": "Fixture User",
+        "picture": "https://example.invalid/avatar"
+      },
+      "assist": {
+        "paidTier": {
+          "id": "fixture-tier",
+          "name": "Tier",
+          "description": "Fixture only",
+          "usesGcpTos": true,
+          "isDefault": true,
+          "userDefinedCloudaicompanionProject": true,
+          "upgradeSubscriptionUri": "https://example.invalid/upgrade",
+          "upgradeSubscriptionText": "Upgrade",
+          "upgradeButtonText": "Choose",
+          "clientExperienceTag": "fixture"
+        },
+        "currentTier": {
+          "id": "ignored-current"
+        }
+      },
+      "cascade": null,
+      "oauth_topic": "CvgBCh9hdXRoU3RhdGVXaXRoQ29udGV4dFNlbnRpbmVsS2V5EtQBCtEBeyJzdGF0ZSI6InNpZ25lZEluIiwiY29udGV4dCI6eyJwcm9qZWN0IjoiIiwic2hvd1Byb2plY3RFcnJvciI6ZmFsc2UsImVycm9yTWVzc2FnZSI6IiIsImluZWxpZ2libGVNZXNzYWdlIjoiIiwidmVyaWZpY2F0aW9uVXJsIjoiIiwiaXNHY3BUb3MiOnRydWUsImJyb3dzZXJPcGVuRmFpbGVkIjpmYWxzZSwiYXBwZWFsVXJsIjoiIiwiYXBwZWFsTGlua1RleHQiOiIifX0KawoZb2F1dGhUb2tlbkluZm9TZW50aW5lbEtleRJOCkxDaEJ6ZVc1MGFHVjBhV010WVdOalpYTnpFZ1pDWldGeVpYSWFFWE41Ym5Sb1pYUnBZeTF5WldaeVpYTm9JZ1lJZ0xIdmhnY3dBUT09",
+      "user_topic": "CpECChV1c2VyU3RhdHVzU2VudGluZWxLZXkS9wEK9AFHZ3hHYVhoMGRYSmxJRlZ6WlhJNkYyWnBlSFIxY21WQVpYaGhiWEJzWlM1cGJuWmhiR2xrb2dKc0NneG1hWGgwZFhKbExYUnBaWElTQkZScFpYSWFERVpwZUhSMWNtVWdiMjVzZVNBQk1BRTZIMmgwZEhCek9pOHZaWGhoYlhCc1pTNXBiblpoYkdsa0wzVndaM0poWkdWQ0IxVndaM0poWkdWYUJrTm9iMjl6WldJSFptbDRkSFZ5WldnQmNnY0lBUkRvQnhneXNnSWVhSFIwY0hNNkx5OWxlR0Z0Y0d4bExtbHVkbUZzYVdRdllYWmhkR0Z5",
+      "credits_topic": "CiUKG2F2YWlsYWJsZUNyZWRpdHNTZW50aW5lbEtleRIGCgRFT2dICigKHm1pbmltdW1DcmVkaXRBbW91bnRGb3JVc2FnZUtleRIGCgRFREk9"
+    },
+    {
+      "token": {
+        "access_token": "synthetic-access",
+        "refresh_token": "synthetic-refresh",
+        "token_type": "Bearer",
+        "expiry": "2030-01-01T00:00:00Z",
+        "is_gcp_tos": true,
+        "isGcpTos": true
+      },
+      "user": {
+        "id": "synthetic-user",
+        "email": "fixture@example.invalid",
+        "name": "Fixture User",
+        "picture": "https://example.invalid/avatar"
+      },
+      "assist": {
+        "paidTier": {
+          "id": "fixture-tier",
+          "name": "Tier",
+          "description": "Fixture only",
+          "usesGcpTos": true,
+          "isDefault": true,
+          "userDefinedCloudaicompanionProject": true,
+          "upgradeSubscriptionUri": "https://example.invalid/upgrade",
+          "upgradeSubscriptionText": "Upgrade",
+          "upgradeButtonText": "Choose",
+          "clientExperienceTag": "fixture"
+        },
+        "currentTier": {
+          "id": "ignored-current"
+        }
+      },
+      "cascade": "ChdzeW50aGV0aWMtbW9kZWwtY2F0YWxvZw==",
+      "oauth_topic": "CvgBCh9hdXRoU3RhdGVXaXRoQ29udGV4dFNlbnRpbmVsS2V5EtQBCtEBeyJzdGF0ZSI6InNpZ25lZEluIiwiY29udGV4dCI6eyJwcm9qZWN0IjoiIiwic2hvd1Byb2plY3RFcnJvciI6ZmFsc2UsImVycm9yTWVzc2FnZSI6IiIsImluZWxpZ2libGVNZXNzYWdlIjoiIiwidmVyaWZpY2F0aW9uVXJsIjoiIiwiaXNHY3BUb3MiOnRydWUsImJyb3dzZXJPcGVuRmFpbGVkIjpmYWxzZSwiYXBwZWFsVXJsIjoiIiwiYXBwZWFsTGlua1RleHQiOiIifX0KawoZb2F1dGhUb2tlbkluZm9TZW50aW5lbEtleRJOCkxDaEJ6ZVc1MGFHVjBhV010WVdOalpYTnpFZ1pDWldGeVpYSWFFWE41Ym5Sb1pYUnBZeTF5WldaeVpYTm9JZ1lJZ0xIdmhnY3dBUT09",
+      "user_topic": "CrkCChV1c2VyU3RhdHVzU2VudGluZWxLZXkSnwIKnAJHZ3hHYVhoMGRYSmxJRlZ6WlhJNkYyWnBlSFIxY21WQVpYaGhiWEJzWlM1cGJuWmhiR2xraWdJWkNoZHplVzUwYUdWMGFXTXRiVzlrWld3dFkyRjBZV3h2WjZJQ2JBb01abWw0ZEhWeVpTMTBhV1Z5RWdSVWFXVnlHZ3hHYVhoMGRYSmxJRzl1YkhrZ0FUQUJPaDlvZEhSd2N6b3ZMMlY0WVcxd2JHVXVhVzUyWVd4cFpDOTFjR2R5WVdSbFFnZFZjR2R5WVdSbFdnWkRhRzl2YzJWaUIyWnBlSFIxY21Wb0FYSUhDQUVRNkFjWU1ySUNIbWgwZEhCek9pOHZaWGhoYlhCc1pTNXBiblpoYkdsa0wyRjJZWFJoY2c9PQ==",
+      "credits_topic": "CiUKG2F2YWlsYWJsZUNyZWRpdHNTZW50aW5lbEtleRIGCgRFT2dICigKHm1pbmltdW1DcmVkaXRBbW91bnRGb3JVc2FnZUtleRIGCgRFREk9"
+    },
+    {
+      "token": {
+        "access_token": "synthetic-access",
+        "refresh_token": "synthetic-refresh",
+        "token_type": "Bearer",
+        "expiry": "2030-01-01T00:00:00Z",
+        "is_gcp_tos": true,
+        "isGcpTos": true
+      },
+      "user": {
+        "id": "synthetic-user",
+        "email": "fixture@example.invalid",
+        "name": "Fixture User",
+        "picture": "https://example.invalid/avatar"
+      },
+      "assist": {
+        "paidTier": {
+          "id": "fixture-tier",
+          "name": "Tier",
+          "description": "Fixture only",
+          "usesGcpTos": true,
+          "isDefault": true,
+          "userDefinedCloudaicompanionProject": true,
+          "upgradeSubscriptionUri": "https://example.invalid/upgrade",
+          "upgradeSubscriptionText": "Upgrade",
+          "upgradeButtonText": "Choose",
+          "clientExperienceTag": "fixture",
+          "upgradeSubscriptionType": "GDP"
+        },
+        "currentTier": {
+          "id": "ignored-current"
+        }
+      },
+      "cascade": null,
+      "oauth_topic": "CvgBCh9hdXRoU3RhdGVXaXRoQ29udGV4dFNlbnRpbmVsS2V5EtQBCtEBeyJzdGF0ZSI6InNpZ25lZEluIiwiY29udGV4dCI6eyJwcm9qZWN0IjoiIiwic2hvd1Byb2plY3RFcnJvciI6ZmFsc2UsImVycm9yTWVzc2FnZSI6IiIsImluZWxpZ2libGVNZXNzYWdlIjoiIiwidmVyaWZpY2F0aW9uVXJsIjoiIiwiaXNHY3BUb3MiOnRydWUsImJyb3dzZXJPcGVuRmFpbGVkIjpmYWxzZSwiYXBwZWFsVXJsIjoiIiwiYXBwZWFsTGlua1RleHQiOiIifX0KawoZb2F1dGhUb2tlbkluZm9TZW50aW5lbEtleRJOCkxDaEJ6ZVc1MGFHVjBhV010WVdOalpYTnpFZ1pDWldGeVpYSWFFWE41Ym5Sb1pYUnBZeTF5WldaeVpYTm9JZ1lJZ0xIdmhnY3dBUT09",
+      "user_topic": "CpUCChV1c2VyU3RhdHVzU2VudGluZWxLZXkS+wEK+AFHZ3hHYVhoMGRYSmxJRlZ6WlhJNkYyWnBlSFIxY21WQVpYaGhiWEJzWlM1cGJuWmhiR2xrb2dKdUNneG1hWGgwZFhKbExYUnBaWElTQkZScFpYSWFERVpwZUhSMWNtVWdiMjVzZVNBQk1BRTZIMmgwZEhCek9pOHZaWGhoYlhCc1pTNXBiblpoYkdsa0wzVndaM0poWkdWQ0IxVndaM0poWkdWYUJrTm9iMjl6WldJSFptbDRkSFZ5WldnQmNnY0lBUkRvQnhneVNBR3lBaDVvZEhSd2N6b3ZMMlY0WVcxd2JHVXVhVzUyWVd4cFpDOWhkbUYwWVhJPQ==",
+      "credits_topic": "CiUKG2F2YWlsYWJsZUNyZWRpdHNTZW50aW5lbEtleRIGCgRFT2dICigKHm1pbmltdW1DcmVkaXRBbW91bnRGb3JVc2FnZUtleRIGCgRFREk9"
+    },
+    {
+      "token": {
+        "access_token": "synthetic-access",
+        "refresh_token": "synthetic-refresh",
+        "token_type": "Bearer",
+        "expiry": "2030-01-01T00:00:00Z",
+        "is_gcp_tos": true,
+        "isGcpTos": true
+      },
+      "user": {
+        "id": "synthetic-user",
+        "email": "fixture@example.invalid",
+        "name": "Fixture User",
+        "picture": "https://example.invalid/avatar"
+      },
+      "assist": {
+        "paidTier": {
+          "id": "fixture-tier",
+          "name": "Tier",
+          "description": "Fixture only",
+          "usesGcpTos": true,
+          "isDefault": true,
+          "userDefinedCloudaicompanionProject": true,
+          "upgradeSubscriptionUri": "https://example.invalid/upgrade",
+          "upgradeSubscriptionText": "Upgrade",
+          "upgradeButtonText": "Choose",
+          "clientExperienceTag": "fixture",
+          "upgradeSubscriptionType": "GDP"
+        },
+        "currentTier": {
+          "id": "ignored-current"
+        }
+      },
+      "cascade": "ChdzeW50aGV0aWMtbW9kZWwtY2F0YWxvZw==",
+      "oauth_topic": "CvgBCh9hdXRoU3RhdGVXaXRoQ29udGV4dFNlbnRpbmVsS2V5EtQBCtEBeyJzdGF0ZSI6InNpZ25lZEluIiwiY29udGV4dCI6eyJwcm9qZWN0IjoiIiwic2hvd1Byb2plY3RFcnJvciI6ZmFsc2UsImVycm9yTWVzc2FnZSI6IiIsImluZWxpZ2libGVNZXNzYWdlIjoiIiwidmVyaWZpY2F0aW9uVXJsIjoiIiwiaXNHY3BUb3MiOnRydWUsImJyb3dzZXJPcGVuRmFpbGVkIjpmYWxzZSwiYXBwZWFsVXJsIjoiIiwiYXBwZWFsTGlua1RleHQiOiIifX0KawoZb2F1dGhUb2tlbkluZm9TZW50aW5lbEtleRJOCkxDaEJ6ZVc1MGFHVjBhV010WVdOalpYTnpFZ1pDWldGeVpYSWFFWE41Ym5Sb1pYUnBZeTF5WldaeVpYTm9JZ1lJZ0xIdmhnY3dBUT09",
+      "user_topic": "CrkCChV1c2VyU3RhdHVzU2VudGluZWxLZXkSnwIKnAJHZ3hHYVhoMGRYSmxJRlZ6WlhJNkYyWnBlSFIxY21WQVpYaGhiWEJzWlM1cGJuWmhiR2xraWdJWkNoZHplVzUwYUdWMGFXTXRiVzlrWld3dFkyRjBZV3h2WjZJQ2Jnb01abWw0ZEhWeVpTMTBhV1Z5RWdSVWFXVnlHZ3hHYVhoMGRYSmxJRzl1YkhrZ0FUQUJPaDlvZEhSd2N6b3ZMMlY0WVcxd2JHVXVhVzUyWVd4cFpDOTFjR2R5WVdSbFFnZFZjR2R5WVdSbFdnWkRhRzl2YzJWaUIyWnBlSFIxY21Wb0FYSUhDQUVRNkFjWU1rZ0JzZ0llYUhSMGNITTZMeTlsZUdGdGNHeGxMbWx1ZG1Gc2FXUXZZWFpoZEdGeQ==",
+      "credits_topic": "CiUKG2F2YWlsYWJsZUNyZWRpdHNTZW50aW5lbEtleRIGCgRFT2dICigKHm1pbmltdW1DcmVkaXRBbW91bnRGb3JVc2FnZUtleRIGCgRFREk9"
+    },
+    {
+      "token": {
+        "access_token": "synthetic-access",
+        "refresh_token": "synthetic-refresh",
+        "token_type": "Bearer",
+        "expiry": "2030-01-01T00:00:00Z",
+        "is_gcp_tos": true,
+        "isGcpTos": true
+      },
+      "user": {
+        "id": "synthetic-user",
+        "email": "fixture@example.invalid",
+        "name": "Fixture User",
+        "picture": "https://example.invalid/avatar"
+      },
+      "assist": {
+        "paidTier": {
+          "id": "fixture-tier",
+          "name": "Tier",
+          "description": "Fixture only",
+          "usesGcpTos": true,
+          "isDefault": true,
+          "userDefinedCloudaicompanionProject": true,
+          "upgradeSubscriptionUri": "https://example.invalid/upgrade",
+          "upgradeSubscriptionText": "Upgrade",
+          "upgradeButtonText": "Choose",
+          "clientExperienceTag": "fixture",
+          "upgradeSubscriptionType": "GOOGLE_ONE_HELIUM"
+        },
+        "currentTier": {
+          "id": "ignored-current"
+        }
+      },
+      "cascade": null,
+      "oauth_topic": "CvgBCh9hdXRoU3RhdGVXaXRoQ29udGV4dFNlbnRpbmVsS2V5EtQBCtEBeyJzdGF0ZSI6InNpZ25lZEluIiwiY29udGV4dCI6eyJwcm9qZWN0IjoiIiwic2hvd1Byb2plY3RFcnJvciI6ZmFsc2UsImVycm9yTWVzc2FnZSI6IiIsImluZWxpZ2libGVNZXNzYWdlIjoiIiwidmVyaWZpY2F0aW9uVXJsIjoiIiwiaXNHY3BUb3MiOnRydWUsImJyb3dzZXJPcGVuRmFpbGVkIjpmYWxzZSwiYXBwZWFsVXJsIjoiIiwiYXBwZWFsTGlua1RleHQiOiIifX0KawoZb2F1dGhUb2tlbkluZm9TZW50aW5lbEtleRJOCkxDaEJ6ZVc1MGFHVjBhV010WVdOalpYTnpFZ1pDWldGeVpYSWFFWE41Ym5Sb1pYUnBZeTF5WldaeVpYTm9JZ1lJZ0xIdmhnY3dBUT09",
+      "user_topic": "CpUCChV1c2VyU3RhdHVzU2VudGluZWxLZXkS+wEK+AFHZ3hHYVhoMGRYSmxJRlZ6WlhJNkYyWnBlSFIxY21WQVpYaGhiWEJzWlM1cGJuWmhiR2xrb2dKdUNneG1hWGgwZFhKbExYUnBaWElTQkZScFpYSWFERVpwZUhSMWNtVWdiMjVzZVNBQk1BRTZIMmgwZEhCek9pOHZaWGhoYlhCc1pTNXBiblpoYkdsa0wzVndaM0poWkdWQ0IxVndaM0poWkdWYUJrTm9iMjl6WldJSFptbDRkSFZ5WldnQmNnY0lBUkRvQnhneVNBU3lBaDVvZEhSd2N6b3ZMMlY0WVcxd2JHVXVhVzUyWVd4cFpDOWhkbUYwWVhJPQ==",
+      "credits_topic": "CiUKG2F2YWlsYWJsZUNyZWRpdHNTZW50aW5lbEtleRIGCgRFT2dICigKHm1pbmltdW1DcmVkaXRBbW91bnRGb3JVc2FnZUtleRIGCgRFREk9"
+    },
+    {
+      "token": {
+        "access_token": "synthetic-access",
+        "refresh_token": "synthetic-refresh",
+        "token_type": "Bearer",
+        "expiry": "2030-01-01T00:00:00Z",
+        "is_gcp_tos": true,
+        "isGcpTos": true
+      },
+      "user": {
+        "id": "synthetic-user",
+        "email": "fixture@example.invalid",
+        "name": "Fixture User",
+        "picture": "https://example.invalid/avatar"
+      },
+      "assist": {
+        "paidTier": {
+          "id": "fixture-tier",
+          "name": "Tier",
+          "description": "Fixture only",
+          "usesGcpTos": true,
+          "isDefault": true,
+          "userDefinedCloudaicompanionProject": true,
+          "upgradeSubscriptionUri": "https://example.invalid/upgrade",
+          "upgradeSubscriptionText": "Upgrade",
+          "upgradeButtonText": "Choose",
+          "clientExperienceTag": "fixture",
+          "upgradeSubscriptionType": "GOOGLE_ONE_HELIUM"
+        },
+        "currentTier": {
+          "id": "ignored-current"
+        }
+      },
+      "cascade": "ChdzeW50aGV0aWMtbW9kZWwtY2F0YWxvZw==",
+      "oauth_topic": "CvgBCh9hdXRoU3RhdGVXaXRoQ29udGV4dFNlbnRpbmVsS2V5EtQBCtEBeyJzdGF0ZSI6InNpZ25lZEluIiwiY29udGV4dCI6eyJwcm9qZWN0IjoiIiwic2hvd1Byb2plY3RFcnJvciI6ZmFsc2UsImVycm9yTWVzc2FnZSI6IiIsImluZWxpZ2libGVNZXNzYWdlIjoiIiwidmVyaWZpY2F0aW9uVXJsIjoiIiwiaXNHY3BUb3MiOnRydWUsImJyb3dzZXJPcGVuRmFpbGVkIjpmYWxzZSwiYXBwZWFsVXJsIjoiIiwiYXBwZWFsTGlua1RleHQiOiIifX0KawoZb2F1dGhUb2tlbkluZm9TZW50aW5lbEtleRJOCkxDaEJ6ZVc1MGFHVjBhV010WVdOalpYTnpFZ1pDWldGeVpYSWFFWE41Ym5Sb1pYUnBZeTF5WldaeVpYTm9JZ1lJZ0xIdmhnY3dBUT09",
+      "user_topic": "CrkCChV1c2VyU3RhdHVzU2VudGluZWxLZXkSnwIKnAJHZ3hHYVhoMGRYSmxJRlZ6WlhJNkYyWnBlSFIxY21WQVpYaGhiWEJzWlM1cGJuWmhiR2xraWdJWkNoZHplVzUwYUdWMGFXTXRiVzlrWld3dFkyRjBZV3h2WjZJQ2Jnb01abWw0ZEhWeVpTMTBhV1Z5RWdSVWFXVnlHZ3hHYVhoMGRYSmxJRzl1YkhrZ0FUQUJPaDlvZEhSd2N6b3ZMMlY0WVcxd2JHVXVhVzUyWVd4cFpDOTFjR2R5WVdSbFFnZFZjR2R5WVdSbFdnWkRhRzl2YzJWaUIyWnBlSFIxY21Wb0FYSUhDQUVRNkFjWU1rZ0VzZ0llYUhSMGNITTZMeTlsZUdGdGNHeGxMbWx1ZG1Gc2FXUXZZWFpoZEdGeQ==",
+      "credits_topic": "CiUKG2F2YWlsYWJsZUNyZWRpdHNTZW50aW5lbEtleRIGCgRFT2dICigKHm1pbmltdW1DcmVkaXRBbW91bnRGb3JVc2FnZUtleRIGCgRFREk9"
+    }
+  ]
+}
