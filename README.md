@@ -1,69 +1,45 @@
 <div align="center">
-  <img src="v2/assets/branding/cca-transparent-master.png" width="112" alt="CCA 图标" />
+  <img src="v2/assets/branding/cca-transparent-master.png" width="92" alt="CCA icon" />
   <h1>CCA</h1>
-  <p>Claude Code · Codex · Antigravity 账号与 API 配置管理器</p>
-  <p>Windows / macOS</p>
-  <p><a href="https://github.com/maoka233/CCA/releases">下载安装包</a> · <a href="https://github.com/maoka233/CCA/issues">反馈问题</a> · <a href="docs/BUILD.md">从源码构建</a></p>
+  <p>A desktop profile manager for Claude Code, Codex, and Antigravity on Windows and macOS.</p>
+  <p><a href="https://github.com/maoka233/CCA/releases/tag/v0.2.0-beta.1">Download the beta</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="docs/BUILD.md">Build guide (中文)</a></p>
 </div>
 
-## 简介
+Switching from a Codex account to an API endpoint usually means editing client settings, checking which models the endpoint offers, and confirming that the running client picked up the change. CCA puts those steps in one desktop window. It also manages Claude Code CLI profiles and Antigravity desktop accounts from the same dashboard.
 
-CCA 是一款 AI 编程工具账号与 API 配置管理器。在一个桌面界面中管理 Claude Code、Codex 和 Antigravity，切换账号或 API 配置、查看额度与运行状态。
+## Try the desktop app
 
-账号和 API 分开管理，支持浅色／深色主题与系统托盘，方便在不同账号和服务之间切换。
+Install the official client you want to manage, then choose a package for your machine.
 
-## 功能
+| Platform | Installer | Other packages |
+| --- | --- | --- |
+| Windows x64 | [EXE installer](https://github.com/maoka233/CCA/releases/download/v0.2.0-beta.1/CCA-0.2.0-beta.1-windows-x64-setup.exe) | [MSI](https://github.com/maoka233/CCA/releases/download/v0.2.0-beta.1/CCA-0.2.0-beta.1-windows-x64.msi) or [portable ZIP](https://github.com/maoka233/CCA/releases/download/v0.2.0-beta.1/CCA-0.2.0-beta.1-windows-x64-portable.zip) |
+| macOS Apple Silicon | [DMG](https://github.com/maoka233/CCA/releases/download/v0.2.0-beta.1/CCA-0.2.0-beta.1-macos-arm64.dmg) | [App ZIP](https://github.com/maoka233/CCA/releases/download/v0.2.0-beta.1/CCA-0.2.0-beta.1-macos-arm64-app.zip) |
 
-| 工具 | 功能 |
+These are the **0.2.0-beta.1** builds. The Windows installer can download WebView2 when needed. Windows packages are unsigned. The macOS app is ad-hoc signed and has yet to be notarized. The release includes [SHA-256 checksums](https://github.com/maoka233/CCA/releases/download/v0.2.0-beta.1/SHA256SUMS.txt) and [build metadata](https://github.com/maoka233/CCA/releases/download/v0.2.0-beta.1/BUILD_INFO.json).
+
+For a first switch, open CCA, select your installed client, and add an account you control or an authorized API endpoint. Select the saved profile and check the result in the status panel. Some switches update live configuration files and restart the client. Back up important configuration and sessions before the first switch.
+
+## What each client supports
+
+| Client | Workflow |
 | --- | --- |
-| Codex | 账号授权、API 配置、双击切换、客户端发现与重启、额度查询、上游模型同步、思考强度配置、会话维护 |
-| Claude Code | 官方 CLI 登录、账号管理、API 配置与切换、状态查看 |
-| Antigravity | 浏览器授权、账号管理、热切换、运行身份与额度查询、维护工具 |
-| 通用 | 本地配置与凭据存储、数据导入、操作状态、浅色／深色主题、系统托盘 |
+| Codex desktop | Switch accounts or API profiles, discover upstream models, set reasoning effort, inspect quota, and maintain local sessions. |
+| Claude Code CLI | Use the official CLI login, manage accounts and API profiles, and inspect the active configuration. |
+| Antigravity desktop | Authorize an account in the browser, switch accounts, and check the running identity and quota. |
 
-目前支持 **Codex 桌面端、Claude Code CLI 和 Antigravity 桌面端**。使用前请先安装相应的官方客户端。
+## How CCA checks a switch
 
-## 下载与安装
+A saved profile and a running client's identity can disagree. CCA tracks them separately. Its [status regression tests](v2/scripts/status-details-unit.mjs) cover a profile written to disk, a client that has not reloaded, and an identity confirmed at runtime. Its [model discovery tests](v2/src-tauri/src/providers/model_discovery_tests.rs) use a local HTTP server to exercise model catalogs, authentication failures, rate limits, and unexpected HTML responses.
 
-当前版本为 **`0.2.0-beta.1` 公开测试版**，安装包见 [Releases](https://github.com/maoka233/CCA/releases/tag/v0.2.0-beta.1)。
-
-| 系统 | 安装方式 |
-| --- | --- |
-| Windows x64 | 推荐使用 EXE 安装器；另提供 MSI 和便携 ZIP。便携版解压后运行 `cca-v2.exe`。 |
-| macOS Apple Silicon（arm64） | 打开 DMG，将 `CCA V2.app` 拖入应用程序目录；另提供 App ZIP。 |
-
-Windows 需要 WebView2 Runtime，安装器会在缺失时联网下载。
-
-**首次运行提示：** Windows 安装包尚未做发行签名；macOS 应用使用 ad-hoc 签名，尚未公证。系统可能提示来源警告，请核对下载来源与 Release 中的 `SHA256SUMS.txt`。macOS 可按系统的“隐私与安全性”提示允许打开。
-
-后续版本请从 Releases 手动下载更新。
-
-## 开始使用
-
-1. 打开 CCA，选择需要管理的工具。
-2. 添加账号时按提示完成授权；添加 API 时填写服务地址和密钥。
-3. 在列表中选择账号或 API 配置，执行切换并查看结果。
-
-部分切换操作会修改客户端配置并重启客户端，首次使用前建议备份重要配置与会话。请使用自己拥有或获得授权的账号，并遵守对应服务的使用条款。
-
-## 问题反馈
-
-遇到问题请提交 [Issue](https://github.com/maoka233/CCA/issues)，附上系统版本、CCA 版本、客户端版本和复现步骤。截图与日志请先脱敏，隐藏密钥、token 和账号信息。安全漏洞请通过 [安全报告渠道](SECURITY.md) 反馈。
-
-## 开发
-
-CCA 使用 Rust / Tauri 构建后端，React / TypeScript 构建界面。源码位于 `v2/`，开发环境与打包步骤见 [构建说明](docs/BUILD.md)。
+The backend uses Rust and Tauri. The interface uses React and TypeScript. The [Windows and macOS build workflow](.github/workflows/ci.yml) builds the interface, checks the frontend-to-backend command bindings, and runs the Rust tests on both platforms. To run the same checks locally, install Node.js 24, Rust 1.98.1, and the [platform prerequisites](https://v2.tauri.app/start/prerequisites/), then run the following commands.
 
 ```sh
 cd v2
 npm ci
 npm run build
+node scripts/status-details-unit.mjs
 cargo test --manifest-path src-tauri/Cargo.toml --locked
-npm run tauri -- build
 ```
 
-## 许可
-
-项目采用 [MIT License](LICENSE)。第三方依赖及其许可见 [依赖清单](THIRD_PARTY_INVENTORY.md) 和 [NOTICE](NOTICE)。
-
-CCA 是独立项目，与 OpenAI、Anthropic、Google 没有官方隶属关系。
+Use the [issue tracker](https://github.com/maoka233/CCA/issues) for bugs and [security reporting instructions](SECURITY.md) for sensitive reports. The project uses the [MIT License](LICENSE). Third-party notices are listed in the [dependency inventory](THIRD_PARTY_INVENTORY.md) and [NOTICE](NOTICE). CCA is an independent project.
