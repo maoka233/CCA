@@ -1,11 +1,19 @@
 <div align="center">
   <img src="v2/assets/branding/cca-transparent-master.png" width="92" alt="CCA icon" />
   <h1>CCA</h1>
-  <p>A desktop profile manager for Claude Code, Codex, and Antigravity on Windows and macOS.</p>
+  <p>A desktop API profile manager and runtime configuration verifier for AI coding clients on Windows and macOS.</p>
+  <p>
+    <a href="https://github.com/maoka233/CCA/actions/workflows/ci.yml"><img src="https://github.com/maoka233/CCA/actions/workflows/ci.yml/badge.svg" alt="Build and test" /></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" /></a>
+  </p>
   <p><a href="https://github.com/maoka233/CCA/releases/tag/v0.2.0-beta.1">Download the beta</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="docs/BUILD.md">Build guide (中文)</a></p>
 </div>
 
-Switching from a Codex account to an API endpoint usually means editing client settings, checking which models the endpoint offers, and confirming that the running client picked up the change. CCA puts those steps in one desktop window. It also manages Claude Code CLI profiles and Antigravity desktop accounts from the same dashboard.
+![CCA desktop dashboard showing verified client states and active profiles](docs/media/cca-dashboard.png)
+
+*Desktop dashboard captured against mocked IPC fixtures with no live credentials.*
+
+Switching an AI coding client between a local workspace login and a custom API endpoint usually means hand-editing config files, probing which models the upstream exposes, and checking whether the running process actually reloaded the change. CCA brings endpoint profiles, upstream model discovery, and disk-vs-runtime state verification into one cross-platform Rust/Tauri window.
 
 ## Try the desktop app
 
@@ -24,9 +32,10 @@ For a first switch, open CCA, select your installed client, and add an account y
 
 | Client | Workflow |
 | --- | --- |
-| Codex desktop | Switch accounts or API profiles, discover upstream models, set reasoning effort, inspect quota, and maintain local sessions. |
-| Claude Code CLI | Use the official CLI login, manage accounts and API profiles, and inspect the active configuration. |
-| Antigravity desktop | Authorize an account in the browser, switch accounts, and check the running identity and quota. |
+| Codex desktop | Manage workspace & API endpoint profiles, discover upstream models, configure reasoning effort, inspect status, and maintain local sessions. |
+| Claude Code CLI | Use the official CLI login, manage API profiles, and verify the active runtime configuration. |
+| Antigravity desktop | Authorize workspace profiles via official browser login and verify running identity and status. |
+| Grok Build *(planned)* | Planned support for `~/.grok/config.toml` profiles and MCP server validation — see [#1](https://github.com/maoka233/CCA/issues/1). |
 
 ## How CCA checks a switch
 
